@@ -1,0 +1,121 @@
+{
+  "status": "estimated",
+  "target_property_id": "EGP-000001",
+  "corpus": "synthetic",
+  "scope": "same_location",
+  "comps_count": 8,
+  "estimated_price_per_sqm_egp": 23065.29,
+  "estimated_market_value_egp": 3932632.0,
+  "value_range_low_egp": 3253653.0,
+  "value_range_high_egp": 4611611.0,
+  "confidence_score": 0.813,
+  "confidence_label": "high",
+  "asking_price_egp": 3660000.0,
+  "price_gap_pct": -0.0693,
+  "valuation_signal": "fair",
+  "comparables": [
+    {
+      "property_id": "EGP-000809",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 173.2,
+      "bedrooms": 4,
+      "asking_price_egp": 3790000.0,
+      "asking_price_per_sqm_egp": 21882.22,
+      "similarity": 0.603,
+      "weight": 0.195,
+      "why": "same location, similar size, same bedrooms, same finishing"
+    },
+    {
+      "property_id": "EGP-002286",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 177.9,
+      "bedrooms": 4,
+      "asking_price_egp": 3740000.0,
+      "asking_price_per_sqm_egp": 21023.05,
+      "similarity": 0.546,
+      "weight": 0.138,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-000990",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 181.7,
+      "bedrooms": 4,
+      "asking_price_egp": 4190000.0,
+      "asking_price_per_sqm_egp": 23059.99,
+      "similarity": 0.527,
+      "weight": 0.122,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-001631",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 178.1,
+      "bedrooms": 4,
+      "asking_price_egp": 4570000.0,
+      "asking_price_per_sqm_egp": 25659.74,
+      "similarity": 0.523,
+      "weight": 0.119,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-001242",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 183.1,
+      "bedrooms": 4,
+      "asking_price_egp": 4280000.0,
+      "asking_price_per_sqm_egp": 23375.2,
+      "similarity": 0.511,
+      "weight": 0.11,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-000981",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 171.0,
+      "bedrooms": 4,
+      "asking_price_egp": 4570000.0,
+      "asking_price_per_sqm_egp": 26725.15,
+      "similarity": 0.506,
+      "weight": 0.107,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-002247",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 177.3,
+      "bedrooms": 4,
+      "asking_price_egp": 4130000.0,
+      "asking_price_per_sqm_egp": 23293.85,
+      "similarity": 0.503,
+      "weight": 0.105,
+      "why": "same location, similar size, same bedrooms"
+    },
+    {
+      "property_id": "EGP-000722",
+      "location": "October Gardens",
+      "city": "6th of October",
+      "area_sqm": 168.9,
+      "bedrooms": 4,
+      "asking_price_egp": 3020000.0,
+      "asking_price_per_sqm_egp": 17880.4,
+      "similarity": 0.502,
+      "weight": 0.104,
+      "why": "same location, similar size, same bedrooms, same finishing"
+    }
+  ],
+  "explanation": "Based on 8 comparable listings in October Gardens, the estimated fair value is EGP 3,932,632 (EGP 23,065/sqm), with a likely range of EGP 3,253,653 - 4,611,611. Confidence: high (0.81). The asking price of EGP 3,660,000 is 7% below the comps estimate, so it looks fair.",
+  "warnings": [
+    "Prices are synthetic asking prices, not verified transactions."
+  ],
+  "valuation_method": "similarity_weighted_median_ppsm",
+  "price_type": "asking_price_not_verified_transaction",
+  "target_asking_price_used": false
+}

@@ -1,0 +1,929 @@
+market_month,city,location,price_index_base_100,estimated_avg_price_per_sqm_egp,monthly_change_pct,supply_index_base_100,demand_index_base_100,market_data_type
+2022-01-01,New Cairo,Fifth Settlement,100,24305.48,,96.59,81.34,synthetic_time_series
+2022-02-01,New Cairo,Fifth Settlement,100.571,24444.22,0.00571,96.11,81.16,synthetic_time_series
+2022-03-01,New Cairo,Fifth Settlement,100.825,24506.12,0.00253,94.31,81.4,synthetic_time_series
+2022-04-01,New Cairo,Fifth Settlement,101.682,24714.3,0.00849,97.46,83.35,synthetic_time_series
+2022-05-01,New Cairo,Fifth Settlement,101.903,24768.04,0.00217,98.6,82.04,synthetic_time_series
+2022-06-01,New Cairo,Fifth Settlement,102.912,25013.19,0.0099,100.91,81.62,synthetic_time_series
+2022-07-01,New Cairo,Fifth Settlement,103.456,25145.37,0.00528,101.44,82.37,synthetic_time_series
+2022-08-01,New Cairo,Fifth Settlement,103.881,25248.77,0.00411,100.67,83.93,synthetic_time_series
+2022-09-01,New Cairo,Fifth Settlement,104.096,25300.96,0.00207,99.74,84.22,synthetic_time_series
+2022-10-01,New Cairo,Fifth Settlement,104.353,25363.45,0.00247,99.1,83.31,synthetic_time_series
+2022-11-01,New Cairo,Fifth Settlement,104.573,25417.05,0.00211,97.11,83.46,synthetic_time_series
+2022-12-01,New Cairo,Fifth Settlement,105.332,25601.54,0.00726,98.73,83.78,synthetic_time_series
+2023-01-01,New Cairo,Fifth Settlement,107.075,26025.09,0.01654,99.56,83.76,synthetic_time_series
+2023-02-01,New Cairo,Fifth Settlement,108.865,26460.06,0.01671,98.02,83.27,synthetic_time_series
+2023-03-01,New Cairo,Fifth Settlement,110.387,26830.14,0.01399,98.96,82.2,synthetic_time_series
+2023-04-01,New Cairo,Fifth Settlement,112.972,27458.45,0.02342,98.17,84.15,synthetic_time_series
+2023-05-01,New Cairo,Fifth Settlement,115.203,28000.54,0.01974,98.47,84.27,synthetic_time_series
+2023-06-01,New Cairo,Fifth Settlement,117.901,28656.29,0.02342,97.75,83.48,synthetic_time_series
+2023-07-01,New Cairo,Fifth Settlement,120.295,29238.27,0.02031,98.49,82.85,synthetic_time_series
+2023-08-01,New Cairo,Fifth Settlement,123.183,29940.29,0.02401,100.29,82.79,synthetic_time_series
+2023-09-01,New Cairo,Fifth Settlement,125.692,30549.99,0.02036,99.73,83.62,synthetic_time_series
+2023-10-01,New Cairo,Fifth Settlement,128.012,31114.01,0.01846,100.04,83.97,synthetic_time_series
+2023-11-01,New Cairo,Fifth Settlement,130.434,31702.73,0.01892,100.14,86.37,synthetic_time_series
+2023-12-01,New Cairo,Fifth Settlement,132.491,32202.61,0.01577,103.2,87.08,synthetic_time_series
+2024-01-01,New Cairo,Fifth Settlement,134.408,32668.62,0.01447,101.67,87.26,synthetic_time_series
+2024-02-01,New Cairo,Fifth Settlement,135.983,33051.39,0.01172,102.79,87.1,synthetic_time_series
+2024-03-01,New Cairo,Fifth Settlement,142.609,34661.71,0.04872,102.25,87.77,synthetic_time_series
+2024-04-01,New Cairo,Fifth Settlement,147.539,35860.17,0.03458,102.58,87.56,synthetic_time_series
+2024-05-01,New Cairo,Fifth Settlement,150.929,36684.14,0.02298,101.28,86.81,synthetic_time_series
+2024-06-01,New Cairo,Fifth Settlement,154.509,37554.2,0.02372,101.06,86.63,synthetic_time_series
+2024-07-01,New Cairo,Fifth Settlement,157.096,38182.87,0.01674,99.95,86.06,synthetic_time_series
+2024-08-01,New Cairo,Fifth Settlement,159.411,38745.61,0.01474,102.24,86.1,synthetic_time_series
+2024-09-01,New Cairo,Fifth Settlement,163.19,39664.01,0.0237,100.93,84.8,synthetic_time_series
+2024-10-01,New Cairo,Fifth Settlement,166.568,40485.13,0.0207,101.59,85.19,synthetic_time_series
+2024-11-01,New Cairo,Fifth Settlement,169.082,41096.29,0.0151,101.36,86.25,synthetic_time_series
+2024-12-01,New Cairo,Fifth Settlement,172.344,41889.04,0.01929,101.44,86.95,synthetic_time_series
+2025-01-01,New Cairo,Fifth Settlement,173.981,42286.83,0.0095,101.93,87.37,synthetic_time_series
+2025-02-01,New Cairo,Fifth Settlement,177.297,43092.86,0.01906,102.77,88.33,synthetic_time_series
+2025-03-01,New Cairo,Fifth Settlement,181.532,44122.35,0.02389,101.89,87.52,synthetic_time_series
+2025-04-01,New Cairo,Fifth Settlement,182.333,44316.84,0.00441,103.05,86.36,synthetic_time_series
+2025-05-01,New Cairo,Fifth Settlement,183.426,44582.68,0.006,104.04,85.05,synthetic_time_series
+2025-06-01,New Cairo,Fifth Settlement,183.981,44717.36,0.00302,104.25,85.86,synthetic_time_series
+2025-07-01,New Cairo,Fifth Settlement,186.086,45228.98,0.01144,102.22,86.03,synthetic_time_series
+2025-08-01,New Cairo,Fifth Settlement,188.834,45897.08,0.01477,102.78,85.86,synthetic_time_series
+2025-09-01,New Cairo,Fifth Settlement,191.119,46452.47,0.0121,102.12,85.68,synthetic_time_series
+2025-10-01,New Cairo,Fifth Settlement,193.887,47125.19,0.01448,101.04,84.57,synthetic_time_series
+2025-11-01,New Cairo,Fifth Settlement,196.863,47848.49,0.01535,100.95,85.05,synthetic_time_series
+2025-12-01,New Cairo,Fifth Settlement,199.815,48565.89,0.01499,99.43,85.8,synthetic_time_series
+2026-01-01,New Cairo,Fifth Settlement,202.148,49133.06,0.01168,100.43,86.57,synthetic_time_series
+2026-02-01,New Cairo,Fifth Settlement,203.607,49487.56,0.00722,98.96,86.27,synthetic_time_series
+2026-03-01,New Cairo,Fifth Settlement,204.992,49824.25,0.0068,98.25,87.97,synthetic_time_series
+2026-04-01,New Cairo,Fifth Settlement,205.935,50053.53,0.0046,100.87,89.21,synthetic_time_series
+2026-05-01,New Cairo,Fifth Settlement,207.277,50379.59,0.00651,99.11,87.23,synthetic_time_series
+2026-06-01,New Cairo,Fifth Settlement,209.757,50982.42,0.01197,98.59,88.24,synthetic_time_series
+2026-07-01,New Cairo,Fifth Settlement,212.405,51626.12,0.01263,97.73,86.62,synthetic_time_series
+2026-08-01,New Cairo,Fifth Settlement,213.852,51977.85,0.00681,97.62,86.02,synthetic_time_series
+2026-09-01,New Cairo,Fifth Settlement,214.696,52182.85,0.00394,96.67,87.09,synthetic_time_series
+2026-10-01,New Cairo,Fifth Settlement,213.944,52000,-0.0035,97.38,88,synthetic_time_series
+2022-01-01,New Cairo,Bait El Watan,100,15041.3,,99.45,81.04,synthetic_time_series
+2022-02-01,New Cairo,Bait El Watan,100.953,15184.7,0.00953,101.07,80.31,synthetic_time_series
+2022-03-01,New Cairo,Bait El Watan,102.181,15369.36,0.01216,100.06,80.02,synthetic_time_series
+2022-04-01,New Cairo,Bait El Watan,103.099,15507.42,0.00898,100.95,79.33,synthetic_time_series
+2022-05-01,New Cairo,Bait El Watan,104.458,15711.9,0.01319,103.57,80.03,synthetic_time_series
+2022-06-01,New Cairo,Bait El Watan,104.982,15790.7,0.00502,102.68,79.51,synthetic_time_series
+2022-07-01,New Cairo,Bait El Watan,105.414,15855.67,0.00411,103.24,79.91,synthetic_time_series
+2022-08-01,New Cairo,Bait El Watan,106.207,15974.9,0.00752,101.01,79.66,synthetic_time_series
+2022-09-01,New Cairo,Bait El Watan,106.781,16061.19,0.0054,101.15,80.84,synthetic_time_series
+2022-10-01,New Cairo,Bait El Watan,107.006,16095.04,0.00211,99.92,82.57,synthetic_time_series
+2022-11-01,New Cairo,Bait El Watan,107.009,16095.57,3e-05,101,80.86,synthetic_time_series
+2022-12-01,New Cairo,Bait El Watan,107.999,16244.52,0.00925,101.71,81.56,synthetic_time_series
+2023-01-01,New Cairo,Bait El Watan,110.444,16612.28,0.02264,100.41,83.42,synthetic_time_series
+2023-02-01,New Cairo,Bait El Watan,112.747,16958.64,0.02085,100.43,83.24,synthetic_time_series
+2023-03-01,New Cairo,Bait El Watan,114.924,17286.1,0.01931,100.18,82.6,synthetic_time_series
+2023-04-01,New Cairo,Bait El Watan,116.769,17563.63,0.01606,98.8,82.42,synthetic_time_series
+2023-05-01,New Cairo,Bait El Watan,118.823,17872.56,0.01759,98.35,82.92,synthetic_time_series
+2023-06-01,New Cairo,Bait El Watan,121.065,18209.83,0.01887,98.91,80.92,synthetic_time_series
+2023-07-01,New Cairo,Bait El Watan,123.45,18568.56,0.0197,98.07,80.82,synthetic_time_series
+2023-08-01,New Cairo,Bait El Watan,125.418,18864.55,0.01594,98.56,79.25,synthetic_time_series
+2023-09-01,New Cairo,Bait El Watan,129.781,19520.79,0.03479,99.56,79.65,synthetic_time_series
+2023-10-01,New Cairo,Bait El Watan,132.732,19964.62,0.02274,100.62,79.17,synthetic_time_series
+2023-11-01,New Cairo,Bait El Watan,133.445,20071.88,0.00537,101.31,79.01,synthetic_time_series
+2023-12-01,New Cairo,Bait El Watan,135.569,20391.37,0.01592,100.18,78.17,synthetic_time_series
+2024-01-01,New Cairo,Bait El Watan,138.496,20831.57,0.02159,99.9,78.66,synthetic_time_series
+2024-02-01,New Cairo,Bait El Watan,141.867,21338.7,0.02434,99.57,77.45,synthetic_time_series
+2024-03-01,New Cairo,Bait El Watan,149.799,22531.67,0.05591,97.69,78.13,synthetic_time_series
+2024-04-01,New Cairo,Bait El Watan,156.048,23471.61,0.04172,98.01,76.42,synthetic_time_series
+2024-05-01,New Cairo,Bait El Watan,159.376,23972.16,0.02133,96.34,75.19,synthetic_time_series
+2024-06-01,New Cairo,Bait El Watan,161.475,24287.88,0.01317,98.21,75.46,synthetic_time_series
+2024-07-01,New Cairo,Bait El Watan,164.043,24674.24,0.01591,98.44,76.3,synthetic_time_series
+2024-08-01,New Cairo,Bait El Watan,166.71,25075.4,0.01626,98.67,74.53,synthetic_time_series
+2024-09-01,New Cairo,Bait El Watan,169.039,25425.72,0.01397,97.1,74.46,synthetic_time_series
+2024-10-01,New Cairo,Bait El Watan,172.222,25904.42,0.01883,98.42,74.48,synthetic_time_series
+2024-11-01,New Cairo,Bait El Watan,174.537,26252.67,0.01344,97.93,73.45,synthetic_time_series
+2024-12-01,New Cairo,Bait El Watan,177.294,26667.4,0.0158,98.33,73.73,synthetic_time_series
+2025-01-01,New Cairo,Bait El Watan,180.429,27138.84,0.01768,98.12,75.62,synthetic_time_series
+2025-02-01,New Cairo,Bait El Watan,183.232,27560.51,0.01554,99.32,76.12,synthetic_time_series
+2025-03-01,New Cairo,Bait El Watan,184.91,27812.86,0.00916,100.12,76.34,synthetic_time_series
+2025-04-01,New Cairo,Bait El Watan,186.515,28054.3,0.00868,101.77,76.29,synthetic_time_series
+2025-05-01,New Cairo,Bait El Watan,189.066,28437.95,0.01368,98.84,75.81,synthetic_time_series
+2025-06-01,New Cairo,Bait El Watan,189.725,28537.17,0.00349,99.7,74.96,synthetic_time_series
+2025-07-01,New Cairo,Bait El Watan,192.599,28969.46,0.01515,99.81,76.21,synthetic_time_series
+2025-08-01,New Cairo,Bait El Watan,194.422,29243.63,0.00946,100.33,77.22,synthetic_time_series
+2025-09-01,New Cairo,Bait El Watan,196.6,29571.28,0.0112,99.55,78.48,synthetic_time_series
+2025-10-01,New Cairo,Bait El Watan,198.459,29850.89,0.00946,100.28,78.15,synthetic_time_series
+2025-11-01,New Cairo,Bait El Watan,199.452,30000.16,0.005,101.02,79.2,synthetic_time_series
+2025-12-01,New Cairo,Bait El Watan,201.859,30362.24,0.01207,100.47,79.74,synthetic_time_series
+2026-01-01,New Cairo,Bait El Watan,203.964,30678.91,0.01043,100.81,79.95,synthetic_time_series
+2026-02-01,New Cairo,Bait El Watan,206.623,31078.73,0.01303,100.4,78.64,synthetic_time_series
+2026-03-01,New Cairo,Bait El Watan,208.612,31377.97,0.00963,98.94,77.84,synthetic_time_series
+2026-04-01,New Cairo,Bait El Watan,209.125,31455.15,0.00246,99.7,78.49,synthetic_time_series
+2026-05-01,New Cairo,Bait El Watan,209.499,31511.42,0.00179,99.89,79.24,synthetic_time_series
+2026-06-01,New Cairo,Bait El Watan,212.031,31892.19,0.01208,100.72,79.66,synthetic_time_series
+2026-07-01,New Cairo,Bait El Watan,214.166,32213.38,0.01007,100.08,80.49,synthetic_time_series
+2026-08-01,New Cairo,Bait El Watan,216.415,32551.69,0.0105,98.7,80.22,synthetic_time_series
+2026-09-01,New Cairo,Bait El Watan,218.706,32896.26,0.01059,99.02,81.78,synthetic_time_series
+2026-10-01,New Cairo,Bait El Watan,219.396,33000,0.00315,99.47,82,synthetic_time_series
+2022-01-01,Nasr City,Abbas El Akkad,100,16740.16,,99.63,72.44,synthetic_time_series
+2022-02-01,Nasr City,Abbas El Akkad,99.453,16648.56,-0.00547,98.49,74.34,synthetic_time_series
+2022-03-01,Nasr City,Abbas El Akkad,98.969,16567.52,-0.00487,98.23,74.32,synthetic_time_series
+2022-04-01,Nasr City,Abbas El Akkad,97.862,16382.31,-0.01118,97.73,73.44,synthetic_time_series
+2022-05-01,Nasr City,Abbas El Akkad,97.328,16292.93,-0.00546,97.95,74.91,synthetic_time_series
+2022-06-01,Nasr City,Abbas El Akkad,97.825,16376.06,0.0051,97.85,75.17,synthetic_time_series
+2022-07-01,Nasr City,Abbas El Akkad,97.743,16362.36,-0.00084,98.73,75.41,synthetic_time_series
+2022-08-01,Nasr City,Abbas El Akkad,97.861,16382.01,0.0012,99.92,75.11,synthetic_time_series
+2022-09-01,Nasr City,Abbas El Akkad,98.821,16542.82,0.00982,100.47,75.06,synthetic_time_series
+2022-10-01,Nasr City,Abbas El Akkad,100.035,16746.07,0.01229,101.13,75.83,synthetic_time_series
+2022-11-01,Nasr City,Abbas El Akkad,101.495,16990.41,0.01459,101.75,73.88,synthetic_time_series
+2022-12-01,Nasr City,Abbas El Akkad,102.074,17087.41,0.00571,101.3,73.21,synthetic_time_series
+2023-01-01,Nasr City,Abbas El Akkad,104.121,17430.01,0.02005,100.69,74.19,synthetic_time_series
+2023-02-01,Nasr City,Abbas El Akkad,105.587,17675.48,0.01408,101.27,73.85,synthetic_time_series
+2023-03-01,Nasr City,Abbas El Akkad,107.742,18036.2,0.02041,101.32,74.02,synthetic_time_series
+2023-04-01,Nasr City,Abbas El Akkad,110.346,18472.15,0.02417,101.13,74.71,synthetic_time_series
+2023-05-01,Nasr City,Abbas El Akkad,112.124,18769.76,0.01611,102.6,73.8,synthetic_time_series
+2023-06-01,Nasr City,Abbas El Akkad,114.074,19096.14,0.01739,103.64,71.96,synthetic_time_series
+2023-07-01,Nasr City,Abbas El Akkad,116.172,19447.36,0.01839,102.35,72.23,synthetic_time_series
+2023-08-01,Nasr City,Abbas El Akkad,116.464,19496.33,0.00252,101.67,73.87,synthetic_time_series
+2023-09-01,Nasr City,Abbas El Akkad,118.393,19819.12,0.01656,101.76,73.6,synthetic_time_series
+2023-10-01,Nasr City,Abbas El Akkad,120.926,20243.26,0.0214,100.01,72.04,synthetic_time_series
+2023-11-01,Nasr City,Abbas El Akkad,124.15,20782.97,0.02666,99.45,73.56,synthetic_time_series
+2023-12-01,Nasr City,Abbas El Akkad,126.585,21190.48,0.01961,98.37,73.11,synthetic_time_series
+2024-01-01,Nasr City,Abbas El Akkad,130.692,21878.14,0.03245,98.16,73.25,synthetic_time_series
+2024-02-01,Nasr City,Abbas El Akkad,132.986,22262.08,0.01755,98.02,73.49,synthetic_time_series
+2024-03-01,Nasr City,Abbas El Akkad,140.622,23540.33,0.05742,98.56,74.58,synthetic_time_series
+2024-04-01,Nasr City,Abbas El Akkad,145.715,24392.95,0.03622,99.99,76.13,synthetic_time_series
+2024-05-01,Nasr City,Abbas El Akkad,147.92,24762.09,0.01513,99.36,76.51,synthetic_time_series
+2024-06-01,Nasr City,Abbas El Akkad,150.376,25173.17,0.0166,99.89,77.81,synthetic_time_series
+2024-07-01,Nasr City,Abbas El Akkad,151.4,25344.58,0.00681,101.06,75.71,synthetic_time_series
+2024-08-01,Nasr City,Abbas El Akkad,151.223,25314.98,-0.00117,101.2,73.65,synthetic_time_series
+2024-09-01,Nasr City,Abbas El Akkad,151.91,25430.05,0.00455,100.88,73.34,synthetic_time_series
+2024-10-01,Nasr City,Abbas El Akkad,153.012,25614.51,0.00725,101.1,73.08,synthetic_time_series
+2024-11-01,Nasr City,Abbas El Akkad,152.913,25597.94,-0.00065,101.97,73.69,synthetic_time_series
+2024-12-01,Nasr City,Abbas El Akkad,153.658,25722.55,0.00487,102.1,73.54,synthetic_time_series
+2025-01-01,Nasr City,Abbas El Akkad,154.801,25913.87,0.00744,102.43,72.49,synthetic_time_series
+2025-02-01,Nasr City,Abbas El Akkad,154.645,25887.82,-0.00101,100.58,72.71,synthetic_time_series
+2025-03-01,Nasr City,Abbas El Akkad,155.385,26011.65,0.00478,101.84,72.79,synthetic_time_series
+2025-04-01,Nasr City,Abbas El Akkad,156.829,26253.41,0.00929,101.78,73.01,synthetic_time_series
+2025-05-01,Nasr City,Abbas El Akkad,159.394,26682.89,0.01636,101.51,73.09,synthetic_time_series
+2025-06-01,Nasr City,Abbas El Akkad,162.33,27174.26,0.01842,101.7,73.98,synthetic_time_series
+2025-07-01,Nasr City,Abbas El Akkad,165.645,27729.31,0.02043,101.73,76.62,synthetic_time_series
+2025-08-01,Nasr City,Abbas El Akkad,168.613,28226.14,0.01792,100.18,76.03,synthetic_time_series
+2025-09-01,Nasr City,Abbas El Akkad,171.159,28652.27,0.0151,99.94,76.87,synthetic_time_series
+2025-10-01,Nasr City,Abbas El Akkad,172.454,28869.16,0.00757,99.58,77.67,synthetic_time_series
+2025-11-01,Nasr City,Abbas El Akkad,172.626,28897.79,0.00099,101.25,77.1,synthetic_time_series
+2025-12-01,Nasr City,Abbas El Akkad,173.442,29034.39,0.00473,101.27,76.71,synthetic_time_series
+2026-01-01,Nasr City,Abbas El Akkad,173.992,29126.47,0.00317,100.78,76.55,synthetic_time_series
+2026-02-01,Nasr City,Abbas El Akkad,175.612,29397.73,0.00931,101.29,77.65,synthetic_time_series
+2026-03-01,Nasr City,Abbas El Akkad,177.485,29711.21,0.01066,102.47,79.88,synthetic_time_series
+2026-04-01,Nasr City,Abbas El Akkad,179.742,30089.11,0.01272,104.68,81.31,synthetic_time_series
+2026-05-01,Nasr City,Abbas El Akkad,178.876,29944.13,-0.00482,103.38,80.67,synthetic_time_series
+2026-06-01,Nasr City,Abbas El Akkad,179.389,30030,0.00287,103.6,78.3,synthetic_time_series
+2026-07-01,Nasr City,Abbas El Akkad,180.965,30293.91,0.00879,103.03,78.95,synthetic_time_series
+2026-08-01,Nasr City,Abbas El Akkad,182.493,30549.61,0.00844,102.93,77.28,synthetic_time_series
+2026-09-01,Nasr City,Abbas El Akkad,184.264,30846.05,0.0097,103.92,76.22,synthetic_time_series
+2026-10-01,Nasr City,Abbas El Akkad,185.183,31000,0.00499,102.33,78,synthetic_time_series
+2022-01-01,Nasr City,Makram Ebeid,100,17471.28,,97.7,78.55,synthetic_time_series
+2022-02-01,Nasr City,Makram Ebeid,100.432,17546.72,0.00432,99.9,79.77,synthetic_time_series
+2022-03-01,Nasr City,Makram Ebeid,101.634,17756.75,0.01197,100.52,80.23,synthetic_time_series
+2022-04-01,Nasr City,Makram Ebeid,102.5,17908.08,0.00852,100.11,78.6,synthetic_time_series
+2022-05-01,Nasr City,Makram Ebeid,103.342,18055.25,0.00822,100,79.38,synthetic_time_series
+2022-06-01,Nasr City,Makram Ebeid,104.255,18214.6,0.00883,101.85,76.95,synthetic_time_series
+2022-07-01,Nasr City,Makram Ebeid,104.44,18247.08,0.00178,101.02,78.07,synthetic_time_series
+2022-08-01,Nasr City,Makram Ebeid,104.007,18171.3,-0.00415,99.73,77.48,synthetic_time_series
+2022-09-01,Nasr City,Makram Ebeid,104.754,18301.89,0.00719,100.52,79.01,synthetic_time_series
+2022-10-01,Nasr City,Makram Ebeid,106.422,18593.24,0.01592,102.24,78.53,synthetic_time_series
+2022-11-01,Nasr City,Makram Ebeid,108.075,18882.11,0.01554,101.7,78.36,synthetic_time_series
+2022-12-01,Nasr City,Makram Ebeid,107.592,18797.77,-0.00447,102.79,77.06,synthetic_time_series
+2023-01-01,Nasr City,Makram Ebeid,109.513,19133.28,0.01785,102.13,77.17,synthetic_time_series
+2023-02-01,Nasr City,Makram Ebeid,111.241,19435.23,0.01578,101.01,75.74,synthetic_time_series
+2023-03-01,Nasr City,Makram Ebeid,113.389,19810.43,0.01931,100.77,74.53,synthetic_time_series
+2023-04-01,Nasr City,Makram Ebeid,115.415,20164.44,0.01787,99.65,73.58,synthetic_time_series
+2023-05-01,Nasr City,Makram Ebeid,117.885,20595.98,0.0214,99.26,73.38,synthetic_time_series
+2023-06-01,Nasr City,Makram Ebeid,120.439,21042.24,0.02167,98.62,74.47,synthetic_time_series
+2023-07-01,Nasr City,Makram Ebeid,121.908,21298.95,0.0122,98.78,75.94,synthetic_time_series
+2023-08-01,Nasr City,Makram Ebeid,124.215,21701.9,0.01892,99.09,75.21,synthetic_time_series
+2023-09-01,Nasr City,Makram Ebeid,126.267,22060.53,0.01653,97.42,74.77,synthetic_time_series
+2023-10-01,Nasr City,Makram Ebeid,127.818,22331.46,0.01228,97.05,73.14,synthetic_time_series
+2023-11-01,Nasr City,Makram Ebeid,130.082,22727.05,0.01771,98.61,74.86,synthetic_time_series
+2023-12-01,Nasr City,Makram Ebeid,131.909,23046.21,0.01404,98.08,75.41,synthetic_time_series
+2024-01-01,Nasr City,Makram Ebeid,132.751,23193.3,0.00638,98.79,75.78,synthetic_time_series
+2024-02-01,Nasr City,Makram Ebeid,134.16,23439.4,0.01061,97.73,77.19,synthetic_time_series
+2024-03-01,Nasr City,Makram Ebeid,139.514,24374.86,0.03991,98.57,76.92,synthetic_time_series
+2024-04-01,Nasr City,Makram Ebeid,141.517,24724.9,0.01436,99.28,78.13,synthetic_time_series
+2024-05-01,Nasr City,Makram Ebeid,143.761,25116.85,0.01585,101.38,77.77,synthetic_time_series
+2024-06-01,Nasr City,Makram Ebeid,146.138,25532.13,0.01653,101.9,79.24,synthetic_time_series
+2024-07-01,Nasr City,Makram Ebeid,149.994,26205.83,0.02639,102.07,77.18,synthetic_time_series
+2024-08-01,Nasr City,Makram Ebeid,152.756,26688.43,0.01842,102.8,77.29,synthetic_time_series
+2024-09-01,Nasr City,Makram Ebeid,155.173,27110.69,0.01582,102.77,79.35,synthetic_time_series
+2024-10-01,Nasr City,Makram Ebeid,158.286,27654.58,0.02006,102.19,79.17,synthetic_time_series
+2024-11-01,Nasr City,Makram Ebeid,160.067,27965.66,0.01125,100.15,78.9,synthetic_time_series
+2024-12-01,Nasr City,Makram Ebeid,161.305,28182.09,0.00774,100.24,79.94,synthetic_time_series
+2025-01-01,Nasr City,Makram Ebeid,163.151,28504.51,0.01144,100.11,77.76,synthetic_time_series
+2025-02-01,Nasr City,Makram Ebeid,163.462,28558.81,0.00191,101.08,78.06,synthetic_time_series
+2025-03-01,Nasr City,Makram Ebeid,164.113,28672.56,0.00398,103.36,78.51,synthetic_time_series
+2025-04-01,Nasr City,Makram Ebeid,166.638,29113.75,0.01539,100.35,81.04,synthetic_time_series
+2025-05-01,Nasr City,Makram Ebeid,167.2,29211.97,0.00337,99.43,81.44,synthetic_time_series
+2025-06-01,Nasr City,Makram Ebeid,169.12,29547.35,0.01148,101.55,81.16,synthetic_time_series
+2025-07-01,Nasr City,Makram Ebeid,170.405,29771.91,0.0076,100,80.75,synthetic_time_series
+2025-08-01,Nasr City,Makram Ebeid,173.068,30237.17,0.01563,98.74,79.99,synthetic_time_series
+2025-09-01,Nasr City,Makram Ebeid,175.15,30601.02,0.01203,101.25,80.08,synthetic_time_series
+2025-10-01,Nasr City,Makram Ebeid,177.424,30998.25,0.01298,100.46,79.48,synthetic_time_series
+2025-11-01,Nasr City,Makram Ebeid,178.959,31266.34,0.00865,101.52,79.33,synthetic_time_series
+2025-12-01,Nasr City,Makram Ebeid,178.898,31255.73,-0.00034,102.54,78.64,synthetic_time_series
+2026-01-01,Nasr City,Makram Ebeid,180.11,31467.47,0.00677,101.64,78.11,synthetic_time_series
+2026-02-01,Nasr City,Makram Ebeid,179.411,31345.31,-0.00388,101.47,77.19,synthetic_time_series
+2026-03-01,Nasr City,Makram Ebeid,180.843,31595.62,0.00799,99.58,76.84,synthetic_time_series
+2026-04-01,Nasr City,Makram Ebeid,181.946,31788.23,0.0061,100.99,78.38,synthetic_time_series
+2026-05-01,Nasr City,Makram Ebeid,184.548,32242.93,0.0143,101.65,79.28,synthetic_time_series
+2026-06-01,Nasr City,Makram Ebeid,186.189,32529.59,0.00889,100.9,80.74,synthetic_time_series
+2026-07-01,Nasr City,Makram Ebeid,189.03,33025.87,0.01526,101.5,80.24,synthetic_time_series
+2026-08-01,Nasr City,Makram Ebeid,190.485,33280.13,0.0077,101.98,79.21,synthetic_time_series
+2026-09-01,Nasr City,Makram Ebeid,192.477,33628.19,0.01046,102.69,78.34,synthetic_time_series
+2026-10-01,Nasr City,Makram Ebeid,194.605,34000,0.01106,103.03,80,synthetic_time_series
+2022-01-01,Maadi,Degla,100,25619.24,,103.27,83.16,synthetic_time_series
+2022-02-01,Maadi,Degla,100.227,25677.4,0.00227,102.86,82.59,synthetic_time_series
+2022-03-01,Maadi,Degla,100.968,25867.15,0.00739,104.76,84.24,synthetic_time_series
+2022-04-01,Maadi,Degla,101.562,26019.51,0.00589,105.07,83.96,synthetic_time_series
+2022-05-01,Maadi,Degla,102.629,26292.89,0.01051,105.24,83.14,synthetic_time_series
+2022-06-01,Maadi,Degla,103.234,26447.69,0.00589,105.89,83.18,synthetic_time_series
+2022-07-01,Maadi,Degla,104.252,26708.51,0.00986,106.02,82.93,synthetic_time_series
+2022-08-01,Maadi,Degla,104.797,26848.15,0.00523,105.53,83.12,synthetic_time_series
+2022-09-01,Maadi,Degla,105.193,26949.62,0.00378,105.12,82.03,synthetic_time_series
+2022-10-01,Maadi,Degla,105.626,27060.59,0.00412,104.13,83.36,synthetic_time_series
+2022-11-01,Maadi,Degla,105.961,27146.43,0.00317,103.41,82.47,synthetic_time_series
+2022-12-01,Maadi,Degla,105.237,26960.86,-0.00684,104.19,82.03,synthetic_time_series
+2023-01-01,Maadi,Degla,107.373,27508.22,0.0203,102.76,81.12,synthetic_time_series
+2023-02-01,Maadi,Degla,109.414,28031.13,0.01901,103.8,82.03,synthetic_time_series
+2023-03-01,Maadi,Degla,111.472,28558.3,0.01881,103.68,82.14,synthetic_time_series
+2023-04-01,Maadi,Degla,113.445,29063.78,0.0177,105.98,81.43,synthetic_time_series
+2023-05-01,Maadi,Degla,115.82,29672.22,0.02093,104.84,80.88,synthetic_time_series
+2023-06-01,Maadi,Degla,118.162,30272.21,0.02022,103.57,80.24,synthetic_time_series
+2023-07-01,Maadi,Degla,120.154,30782.45,0.01685,101.99,80.69,synthetic_time_series
+2023-08-01,Maadi,Degla,121.689,31175.92,0.01278,101.21,80.49,synthetic_time_series
+2023-09-01,Maadi,Degla,122.844,31471.75,0.00949,99.15,80.17,synthetic_time_series
+2023-10-01,Maadi,Degla,124.884,31994.28,0.0166,100.46,80.06,synthetic_time_series
+2023-11-01,Maadi,Degla,126.462,32398.57,0.01264,102.04,79.92,synthetic_time_series
+2023-12-01,Maadi,Degla,128.207,32845.58,0.0138,102.28,80.54,synthetic_time_series
+2024-01-01,Maadi,Degla,130.224,33362.32,0.01573,102.14,79.76,synthetic_time_series
+2024-02-01,Maadi,Degla,132.25,33881.51,0.01556,100.52,81.96,synthetic_time_series
+2024-03-01,Maadi,Degla,138.147,35392.33,0.04459,99.58,83.45,synthetic_time_series
+2024-04-01,Maadi,Degla,142.27,36448.42,0.02984,99.77,82.36,synthetic_time_series
+2024-05-01,Maadi,Degla,143.82,36845.47,0.01089,98.66,83.76,synthetic_time_series
+2024-06-01,Maadi,Degla,145.852,37366.19,0.01413,101.11,84.94,synthetic_time_series
+2024-07-01,Maadi,Degla,147.346,37748.84,0.01024,102.58,86.36,synthetic_time_series
+2024-08-01,Maadi,Degla,149.739,38361.96,0.01624,101.79,85.33,synthetic_time_series
+2024-09-01,Maadi,Degla,152.801,39146.49,0.02045,102.17,83.94,synthetic_time_series
+2024-10-01,Maadi,Degla,155.564,39854.19,0.01808,102.43,83.78,synthetic_time_series
+2024-11-01,Maadi,Degla,157.784,40423.06,0.01427,99.97,83.39,synthetic_time_series
+2024-12-01,Maadi,Degla,159.967,40982.22,0.01383,100.75,82.52,synthetic_time_series
+2025-01-01,Maadi,Degla,162.426,41612.4,0.01538,98.07,81.29,synthetic_time_series
+2025-02-01,Maadi,Degla,164.612,42172.41,0.01346,100.54,81.04,synthetic_time_series
+2025-03-01,Maadi,Degla,164.7,42194.78,0.00053,101.48,81.41,synthetic_time_series
+2025-04-01,Maadi,Degla,166.255,42593.18,0.00944,101.9,81.88,synthetic_time_series
+2025-05-01,Maadi,Degla,168.678,43213.98,0.01458,101.82,82.16,synthetic_time_series
+2025-06-01,Maadi,Degla,170.477,43674.87,0.01067,101.33,82.45,synthetic_time_series
+2025-07-01,Maadi,Degla,171.069,43826.49,0.00347,101.32,82.83,synthetic_time_series
+2025-08-01,Maadi,Degla,170.679,43726.64,-0.00228,102.12,82.15,synthetic_time_series
+2025-09-01,Maadi,Degla,170.076,43572.14,-0.00353,100.79,83.13,synthetic_time_series
+2025-10-01,Maadi,Degla,171.907,44041.14,0.01076,103.07,83.16,synthetic_time_series
+2025-11-01,Maadi,Degla,172.184,44112.2,0.00161,106.59,82.8,synthetic_time_series
+2025-12-01,Maadi,Degla,172.416,44171.54,0.00135,107.64,82.32,synthetic_time_series
+2026-01-01,Maadi,Degla,172.373,44160.61,-0.00025,106.23,82.16,synthetic_time_series
+2026-02-01,Maadi,Degla,172.456,44181.91,0.00048,108.12,81.77,synthetic_time_series
+2026-03-01,Maadi,Degla,173.53,44456.95,0.00623,107.51,80.56,synthetic_time_series
+2026-04-01,Maadi,Degla,175.865,45055.3,0.01346,108.53,81.67,synthetic_time_series
+2026-05-01,Maadi,Degla,178.503,45731,0.015,109.19,81.23,synthetic_time_series
+2026-06-01,Maadi,Degla,179.564,46002.93,0.00595,108.81,82.71,synthetic_time_series
+2026-07-01,Maadi,Degla,180.624,46274.49,0.0059,110.18,82.82,synthetic_time_series
+2026-08-01,Maadi,Degla,181.982,46622.43,0.00752,111.83,84.26,synthetic_time_series
+2026-09-01,Maadi,Degla,182.307,46705.69,0.00179,113.83,84.43,synthetic_time_series
+2026-10-01,Maadi,Degla,183.456,47000,0.0063,115.4,86,synthetic_time_series
+2022-01-01,Maadi,Zahraa El Maadi,100,13903.44,,95.64,71.81,synthetic_time_series
+2022-02-01,Maadi,Zahraa El Maadi,99.573,13844.03,-0.00427,95.06,71.7,synthetic_time_series
+2022-03-01,Maadi,Zahraa El Maadi,99.25,13799.14,-0.00324,94.22,71.34,synthetic_time_series
+2022-04-01,Maadi,Zahraa El Maadi,99.871,13885.51,0.00626,95.41,71.6,synthetic_time_series
+2022-05-01,Maadi,Zahraa El Maadi,101.513,14113.81,0.01644,94.1,70.79,synthetic_time_series
+2022-06-01,Maadi,Zahraa El Maadi,102.779,14289.77,0.01247,94.08,69.62,synthetic_time_series
+2022-07-01,Maadi,Zahraa El Maadi,103.627,14407.68,0.00825,92.11,67.74,synthetic_time_series
+2022-08-01,Maadi,Zahraa El Maadi,104.114,14475.4,0.0047,92.4,66.85,synthetic_time_series
+2022-09-01,Maadi,Zahraa El Maadi,105.631,14686.3,0.01457,94.53,66.07,synthetic_time_series
+2022-10-01,Maadi,Zahraa El Maadi,106.231,14769.79,0.00568,95.83,64.88,synthetic_time_series
+2022-11-01,Maadi,Zahraa El Maadi,106.618,14823.57,0.00364,96.55,64.54,synthetic_time_series
+2022-12-01,Maadi,Zahraa El Maadi,107.101,14890.67,0.00453,98.05,66.64,synthetic_time_series
+2023-01-01,Maadi,Zahraa El Maadi,107.935,15006.65,0.00779,97.46,67.84,synthetic_time_series
+2023-02-01,Maadi,Zahraa El Maadi,111.541,15508.05,0.03341,98.26,68.76,synthetic_time_series
+2023-03-01,Maadi,Zahraa El Maadi,114.027,15853.64,0.02228,99.26,68.52,synthetic_time_series
+2023-04-01,Maadi,Zahraa El Maadi,116.793,16238.28,0.02426,98.21,67.44,synthetic_time_series
+2023-05-01,Maadi,Zahraa El Maadi,119.057,16552.97,0.01938,99.81,67.08,synthetic_time_series
+2023-06-01,Maadi,Zahraa El Maadi,120.241,16717.66,0.00995,99.23,67.85,synthetic_time_series
+2023-07-01,Maadi,Zahraa El Maadi,122.442,17023.71,0.01831,98.86,68.04,synthetic_time_series
+2023-08-01,Maadi,Zahraa El Maadi,124.049,17247.1,0.01312,99.1,67.9,synthetic_time_series
+2023-09-01,Maadi,Zahraa El Maadi,125.058,17387.32,0.00813,100.82,68.84,synthetic_time_series
+2023-10-01,Maadi,Zahraa El Maadi,127.828,17772.44,0.02215,100.4,68.32,synthetic_time_series
+2023-11-01,Maadi,Zahraa El Maadi,130.422,18133.2,0.0203,100.28,70.25,synthetic_time_series
+2023-12-01,Maadi,Zahraa El Maadi,132.788,18462.12,0.01814,98.88,72.1,synthetic_time_series
+2024-01-01,Maadi,Zahraa El Maadi,135.287,18809.57,0.01882,99.64,71.48,synthetic_time_series
+2024-02-01,Maadi,Zahraa El Maadi,137.186,19073.63,0.01404,99.62,71.19,synthetic_time_series
+2024-03-01,Maadi,Zahraa El Maadi,142.907,19868.93,0.0417,99.46,70.88,synthetic_time_series
+2024-04-01,Maadi,Zahraa El Maadi,146.98,20435.32,0.02851,99.8,71.55,synthetic_time_series
+2024-05-01,Maadi,Zahraa El Maadi,149.472,20781.7,0.01695,100.21,71.07,synthetic_time_series
+2024-06-01,Maadi,Zahraa El Maadi,150.402,20911.03,0.00622,100.44,68.45,synthetic_time_series
+2024-07-01,Maadi,Zahraa El Maadi,151.66,21085.96,0.00837,99.74,69.36,synthetic_time_series
+2024-08-01,Maadi,Zahraa El Maadi,153.161,21294.68,0.0099,99.44,69.25,synthetic_time_series
+2024-09-01,Maadi,Zahraa El Maadi,154.223,21442.35,0.00693,99.25,70.94,synthetic_time_series
+2024-10-01,Maadi,Zahraa El Maadi,156.132,21707.7,0.01238,99.08,69.83,synthetic_time_series
+2024-11-01,Maadi,Zahraa El Maadi,157.934,21958.22,0.01154,98.4,71.03,synthetic_time_series
+2024-12-01,Maadi,Zahraa El Maadi,160.613,22330.69,0.01696,97.83,71.93,synthetic_time_series
+2025-01-01,Maadi,Zahraa El Maadi,163.721,22762.81,0.01935,97.03,70.71,synthetic_time_series
+2025-02-01,Maadi,Zahraa El Maadi,167.013,23220.55,0.02011,97.28,70.55,synthetic_time_series
+2025-03-01,Maadi,Zahraa El Maadi,169.928,23625.78,0.01745,97.76,71.22,synthetic_time_series
+2025-04-01,Maadi,Zahraa El Maadi,169.57,23576.07,-0.0021,98.57,69.85,synthetic_time_series
+2025-05-01,Maadi,Zahraa El Maadi,172.749,24018.09,0.01875,98.32,71.86,synthetic_time_series
+2025-06-01,Maadi,Zahraa El Maadi,175.54,24406.03,0.01615,100.97,71.63,synthetic_time_series
+2025-07-01,Maadi,Zahraa El Maadi,178.186,24773.96,0.01508,100.08,71.83,synthetic_time_series
+2025-08-01,Maadi,Zahraa El Maadi,179.801,24998.47,0.00906,101.17,73.21,synthetic_time_series
+2025-09-01,Maadi,Zahraa El Maadi,180.35,25074.85,0.00306,100.96,71.68,synthetic_time_series
+2025-10-01,Maadi,Zahraa El Maadi,178.706,24846.33,-0.00911,99.1,71.92,synthetic_time_series
+2025-11-01,Maadi,Zahraa El Maadi,181.546,25241.18,0.01589,99.52,72.6,synthetic_time_series
+2025-12-01,Maadi,Zahraa El Maadi,183.53,25516.92,0.01092,100.33,71.94,synthetic_time_series
+2026-01-01,Maadi,Zahraa El Maadi,186.956,25993.24,0.01867,99.89,72.93,synthetic_time_series
+2026-02-01,Maadi,Zahraa El Maadi,186.101,25874.43,-0.00457,100.82,72.39,synthetic_time_series
+2026-03-01,Maadi,Zahraa El Maadi,185.287,25761.28,-0.00437,101.11,72.73,synthetic_time_series
+2026-04-01,Maadi,Zahraa El Maadi,184.942,25713.31,-0.00186,99.88,74.35,synthetic_time_series
+2026-05-01,Maadi,Zahraa El Maadi,184.654,25673.23,-0.00156,99.81,72.96,synthetic_time_series
+2026-06-01,Maadi,Zahraa El Maadi,183.779,25551.53,-0.00474,101.27,73.32,synthetic_time_series
+2026-07-01,Maadi,Zahraa El Maadi,187.21,26028.66,0.01867,102.39,72.64,synthetic_time_series
+2026-08-01,Maadi,Zahraa El Maadi,189.86,26397.11,0.01416,103.06,73.51,synthetic_time_series
+2026-09-01,Maadi,Zahraa El Maadi,193.471,26899.12,0.01902,103.29,75.71,synthetic_time_series
+2026-10-01,Maadi,Zahraa El Maadi,194.197,27000,0.00375,103.28,76,synthetic_time_series
+2022-01-01,Heliopolis,Korba,100,22378.33,,100.1,81.8,synthetic_time_series
+2022-02-01,Heliopolis,Korba,100.968,22594.9,0.00968,99.04,79.32,synthetic_time_series
+2022-03-01,Heliopolis,Korba,102.724,22987.88,0.01739,98.9,80.89,synthetic_time_series
+2022-04-01,Heliopolis,Korba,103.029,23056.17,0.00297,97.35,81.27,synthetic_time_series
+2022-05-01,Heliopolis,Korba,104.156,23308.48,0.01094,97.41,81.26,synthetic_time_series
+2022-06-01,Heliopolis,Korba,105.187,23539.12,0.00989,97.9,79.76,synthetic_time_series
+2022-07-01,Heliopolis,Korba,105.133,23527,-0.00051,96.29,81.98,synthetic_time_series
+2022-08-01,Heliopolis,Korba,105.457,23599.53,0.00308,95.95,81.31,synthetic_time_series
+2022-09-01,Heliopolis,Korba,106.036,23729.07,0.00549,95.95,79.49,synthetic_time_series
+2022-10-01,Heliopolis,Korba,107.239,23998.2,0.01134,95.37,80.42,synthetic_time_series
+2022-11-01,Heliopolis,Korba,107.351,24023.33,0.00105,94.08,80.56,synthetic_time_series
+2022-12-01,Heliopolis,Korba,107.728,24107.76,0.00351,93.89,78.89,synthetic_time_series
+2023-01-01,Heliopolis,Korba,109.403,24482.47,0.01554,93.17,79.74,synthetic_time_series
+2023-02-01,Heliopolis,Korba,111.004,24840.74,0.01463,92.5,79.38,synthetic_time_series
+2023-03-01,Heliopolis,Korba,113.424,25382.33,0.0218,93.91,78.24,synthetic_time_series
+2023-04-01,Heliopolis,Korba,115.583,25865.47,0.01903,96.85,79.24,synthetic_time_series
+2023-05-01,Heliopolis,Korba,117.282,26245.82,0.0147,97.57,81.25,synthetic_time_series
+2023-06-01,Heliopolis,Korba,118.761,26576.75,0.01261,98.25,80.68,synthetic_time_series
+2023-07-01,Heliopolis,Korba,119.431,26726.56,0.00564,98.37,79.57,synthetic_time_series
+2023-08-01,Heliopolis,Korba,120.988,27075.07,0.01304,97.19,79.39,synthetic_time_series
+2023-09-01,Heliopolis,Korba,122.825,27486.14,0.01518,99.4,79.76,synthetic_time_series
+2023-10-01,Heliopolis,Korba,124.982,27968.81,0.01756,100.13,80.49,synthetic_time_series
+2023-11-01,Heliopolis,Korba,127.035,28428.42,0.01643,99.41,81.28,synthetic_time_series
+2023-12-01,Heliopolis,Korba,129.13,28897.05,0.01648,98.51,82.6,synthetic_time_series
+2024-01-01,Heliopolis,Korba,131,29315.61,0.01448,97.2,81.89,synthetic_time_series
+2024-02-01,Heliopolis,Korba,131.968,29532.16,0.00739,97.66,81.59,synthetic_time_series
+2024-03-01,Heliopolis,Korba,137.083,30676.8,0.03876,97.02,81.64,synthetic_time_series
+2024-04-01,Heliopolis,Korba,141.881,31750.62,0.035,97.02,81.27,synthetic_time_series
+2024-05-01,Heliopolis,Korba,144.004,32225.7,0.01496,99.39,81.8,synthetic_time_series
+2024-06-01,Heliopolis,Korba,147.134,32926.19,0.02174,99.28,81.01,synthetic_time_series
+2024-07-01,Heliopolis,Korba,149.608,33479.7,0.01681,98.94,81.06,synthetic_time_series
+2024-08-01,Heliopolis,Korba,151.791,33968.33,0.01459,97.37,80.62,synthetic_time_series
+2024-09-01,Heliopolis,Korba,154.257,34520.2,0.01625,97.19,80.79,synthetic_time_series
+2024-10-01,Heliopolis,Korba,155.497,34797.53,0.00803,98,80.4,synthetic_time_series
+2024-11-01,Heliopolis,Korba,156.338,34985.76,0.00541,98.62,79.3,synthetic_time_series
+2024-12-01,Heliopolis,Korba,157.432,35230.55,0.007,98.8,78.02,synthetic_time_series
+2025-01-01,Heliopolis,Korba,157.681,35286.38,0.00158,98.14,76.23,synthetic_time_series
+2025-02-01,Heliopolis,Korba,157.727,35296.59,0.00029,97.26,78.07,synthetic_time_series
+2025-03-01,Heliopolis,Korba,158.483,35465.93,0.0048,97.7,78.58,synthetic_time_series
+2025-04-01,Heliopolis,Korba,159.445,35681.24,0.00607,96.79,79.17,synthetic_time_series
+2025-05-01,Heliopolis,Korba,161.167,36066.52,0.0108,96.38,79.54,synthetic_time_series
+2025-06-01,Heliopolis,Korba,164.455,36802.29,0.0204,97.08,81.82,synthetic_time_series
+2025-07-01,Heliopolis,Korba,167.455,37473.57,0.01824,96.8,82.05,synthetic_time_series
+2025-08-01,Heliopolis,Korba,167.713,37531.37,0.00154,94.93,82.23,synthetic_time_series
+2025-09-01,Heliopolis,Korba,168.291,37660.78,0.00345,97.06,81.4,synthetic_time_series
+2025-10-01,Heliopolis,Korba,168.346,37672.96,0.00032,97.89,80.08,synthetic_time_series
+2025-11-01,Heliopolis,Korba,170.996,38266.11,0.01574,98.8,79.98,synthetic_time_series
+2025-12-01,Heliopolis,Korba,172.896,38691.24,0.01111,97.86,78.65,synthetic_time_series
+2026-01-01,Heliopolis,Korba,174.126,38966.39,0.00711,98.76,80.25,synthetic_time_series
+2026-02-01,Heliopolis,Korba,175.495,39272.78,0.00786,98.24,80.46,synthetic_time_series
+2026-03-01,Heliopolis,Korba,176.42,39479.77,0.00527,98.89,80.65,synthetic_time_series
+2026-04-01,Heliopolis,Korba,176.717,39546.24,0.00168,99.19,82.46,synthetic_time_series
+2026-05-01,Heliopolis,Korba,176.672,39536.3,-0.00025,98.21,84.05,synthetic_time_series
+2026-06-01,Heliopolis,Korba,177.457,39711.96,0.00444,96.68,83.58,synthetic_time_series
+2026-07-01,Heliopolis,Korba,180.995,40503.65,0.01994,96.62,83.41,synthetic_time_series
+2026-08-01,Heliopolis,Korba,183.642,41095.99,0.01462,95.7,84.71,synthetic_time_series
+2026-09-01,Heliopolis,Korba,184.698,41332.42,0.00575,94.05,84.17,synthetic_time_series
+2026-10-01,Heliopolis,Korba,187.682,42000,0.01615,94.08,84,synthetic_time_series
+2022-01-01,Heliopolis,Nozha,100,17622.18,,99.95,71.22,synthetic_time_series
+2022-02-01,Heliopolis,Nozha,100.509,17711.86,0.00509,102.56,74.08,synthetic_time_series
+2022-03-01,Heliopolis,Nozha,100.938,17787.45,0.00427,103.35,74.55,synthetic_time_series
+2022-04-01,Heliopolis,Nozha,101.007,17799.63,0.00068,101.32,73.34,synthetic_time_series
+2022-05-01,Heliopolis,Nozha,100.912,17782.84,-0.00094,101.66,73.35,synthetic_time_series
+2022-06-01,Heliopolis,Nozha,101.685,17919.07,0.00766,103.06,72.67,synthetic_time_series
+2022-07-01,Heliopolis,Nozha,100.413,17694.94,-0.01251,103.66,71.77,synthetic_time_series
+2022-08-01,Heliopolis,Nozha,100.503,17710.85,0.0009,103.26,73.37,synthetic_time_series
+2022-09-01,Heliopolis,Nozha,100.581,17724.54,0.00077,101.09,74.13,synthetic_time_series
+2022-10-01,Heliopolis,Nozha,101.714,17924.18,0.01126,102.14,73.27,synthetic_time_series
+2022-11-01,Heliopolis,Nozha,103.313,18205.96,0.01572,102.26,74.45,synthetic_time_series
+2022-12-01,Heliopolis,Nozha,103.418,18224.54,0.00102,102.2,73.78,synthetic_time_series
+2023-01-01,Heliopolis,Nozha,106.218,18717.87,0.02707,101.36,73.37,synthetic_time_series
+2023-02-01,Heliopolis,Nozha,108.433,19108.26,0.02086,102.86,74.36,synthetic_time_series
+2023-03-01,Heliopolis,Nozha,110.54,19479.57,0.01943,101.64,74.79,synthetic_time_series
+2023-04-01,Heliopolis,Nozha,112.998,19912.76,0.02224,101.68,74.63,synthetic_time_series
+2023-05-01,Heliopolis,Nozha,114.808,20231.75,0.01602,103.11,72.97,synthetic_time_series
+2023-06-01,Heliopolis,Nozha,116.042,20449.11,0.01074,101.96,72.81,synthetic_time_series
+2023-07-01,Heliopolis,Nozha,118.169,20823.93,0.01833,101.74,72.32,synthetic_time_series
+2023-08-01,Heliopolis,Nozha,118.875,20948.44,0.00598,101.3,73.32,synthetic_time_series
+2023-09-01,Heliopolis,Nozha,120.247,21190.22,0.01154,101.4,72.12,synthetic_time_series
+2023-10-01,Heliopolis,Nozha,122.478,21583.27,0.01855,102.62,72.6,synthetic_time_series
+2023-11-01,Heliopolis,Nozha,124.549,21948.21,0.01691,101.76,72.46,synthetic_time_series
+2023-12-01,Heliopolis,Nozha,127.247,22423.66,0.02166,102.91,70.17,synthetic_time_series
+2024-01-01,Heliopolis,Nozha,128.983,22729.65,0.01365,103.38,72.64,synthetic_time_series
+2024-02-01,Heliopolis,Nozha,130.1,22926.53,0.00866,101,73.22,synthetic_time_series
+2024-03-01,Heliopolis,Nozha,135.745,23921.24,0.04339,101.8,73.02,synthetic_time_series
+2024-04-01,Heliopolis,Nozha,139.744,24625.94,0.02946,99.81,73.4,synthetic_time_series
+2024-05-01,Heliopolis,Nozha,141.466,24929.35,0.01232,99.51,75.7,synthetic_time_series
+2024-06-01,Heliopolis,Nozha,141.808,24989.68,0.00242,99.68,75.26,synthetic_time_series
+2024-07-01,Heliopolis,Nozha,140.639,24783.68,-0.00824,99.66,75.36,synthetic_time_series
+2024-08-01,Heliopolis,Nozha,141.433,24923.5,0.00564,97.66,75.35,synthetic_time_series
+2024-09-01,Heliopolis,Nozha,142.73,25152.15,0.00917,97.88,75.59,synthetic_time_series
+2024-10-01,Heliopolis,Nozha,144.865,25528.44,0.01496,98.03,74.47,synthetic_time_series
+2024-11-01,Heliopolis,Nozha,144.485,25461.34,-0.00263,98.22,74.03,synthetic_time_series
+2024-12-01,Heliopolis,Nozha,144.244,25419.02,-0.00166,99.54,72.92,synthetic_time_series
+2025-01-01,Heliopolis,Nozha,145.684,25672.66,0.00998,99.06,72.98,synthetic_time_series
+2025-02-01,Heliopolis,Nozha,146.943,25894.61,0.00865,97.3,72.33,synthetic_time_series
+2025-03-01,Heliopolis,Nozha,148.986,26254.57,0.0139,97.35,72.56,synthetic_time_series
+2025-04-01,Heliopolis,Nozha,150.106,26451.95,0.00752,96.76,73.32,synthetic_time_series
+2025-05-01,Heliopolis,Nozha,149.987,26430.94,-0.00079,99.12,74.85,synthetic_time_series
+2025-06-01,Heliopolis,Nozha,151.737,26739.28,0.01167,98.17,75.22,synthetic_time_series
+2025-07-01,Heliopolis,Nozha,154.585,27241.22,0.01877,99.54,74.93,synthetic_time_series
+2025-08-01,Heliopolis,Nozha,157.065,27678.25,0.01604,99.71,74.44,synthetic_time_series
+2025-09-01,Heliopolis,Nozha,159.458,28099.96,0.01524,99.27,75.35,synthetic_time_series
+2025-10-01,Heliopolis,Nozha,158.891,28000.09,-0.00355,98.67,76.34,synthetic_time_series
+2025-11-01,Heliopolis,Nozha,160.897,28353.62,0.01263,99.73,75.66,synthetic_time_series
+2025-12-01,Heliopolis,Nozha,161.081,28385.9,0.00114,99.38,75.39,synthetic_time_series
+2026-01-01,Heliopolis,Nozha,161.54,28466.92,0.00285,100.71,77.83,synthetic_time_series
+2026-02-01,Heliopolis,Nozha,161.863,28523.8,0.002,101.93,76.58,synthetic_time_series
+2026-03-01,Heliopolis,Nozha,162.405,28619.24,0.00335,103.95,76.62,synthetic_time_series
+2026-04-01,Heliopolis,Nozha,164.134,28924,0.01065,104.5,75.43,synthetic_time_series
+2026-05-01,Heliopolis,Nozha,164.241,28942.9,0.00065,104.91,74.09,synthetic_time_series
+2026-06-01,Heliopolis,Nozha,165.747,29208.17,0.00917,105.64,74.56,synthetic_time_series
+2026-07-01,Heliopolis,Nozha,168.193,29639.22,0.01476,106.77,75.08,synthetic_time_series
+2026-08-01,Heliopolis,Nozha,170.307,30011.87,0.01257,106.81,75.31,synthetic_time_series
+2026-09-01,Heliopolis,Nozha,170.033,29963.61,-0.00161,107.59,77.46,synthetic_time_series
+2026-10-01,Heliopolis,Nozha,170.24,30000,0.00121,106.86,78,synthetic_time_series
+2022-01-01,Sheikh Zayed,Beverly Hills,100,22938.27,,101.35,88.11,synthetic_time_series
+2022-02-01,Sheikh Zayed,Beverly Hills,100.855,23134.3,0.00855,101.48,87.22,synthetic_time_series
+2022-03-01,Sheikh Zayed,Beverly Hills,100.82,23126.44,-0.00034,101.67,87.56,synthetic_time_series
+2022-04-01,Sheikh Zayed,Beverly Hills,100.811,23124.28,-9e-05,102.73,87.4,synthetic_time_series
+2022-05-01,Sheikh Zayed,Beverly Hills,100.949,23155.92,0.00137,104.12,85.49,synthetic_time_series
+2022-06-01,Sheikh Zayed,Beverly Hills,101.518,23286.55,0.00564,101.33,84.83,synthetic_time_series
+2022-07-01,Sheikh Zayed,Beverly Hills,102.154,23432.35,0.00626,102.42,84.43,synthetic_time_series
+2022-08-01,Sheikh Zayed,Beverly Hills,103.123,23654.62,0.00949,100.48,85.15,synthetic_time_series
+2022-09-01,Sheikh Zayed,Beverly Hills,104.046,23866.45,0.00896,98.42,85.69,synthetic_time_series
+2022-10-01,Sheikh Zayed,Beverly Hills,105.48,24195.22,0.01378,99.39,83.85,synthetic_time_series
+2022-11-01,Sheikh Zayed,Beverly Hills,106.519,24433.58,0.00985,99.86,85.4,synthetic_time_series
+2022-12-01,Sheikh Zayed,Beverly Hills,106.891,24518.96,0.00349,99.71,84.97,synthetic_time_series
+2023-01-01,Sheikh Zayed,Beverly Hills,108.778,24951.78,0.01765,97.77,84.28,synthetic_time_series
+2023-02-01,Sheikh Zayed,Beverly Hills,110.758,25405.93,0.0182,97.25,82.92,synthetic_time_series
+2023-03-01,Sheikh Zayed,Beverly Hills,112.354,25771.98,0.01441,99.01,83.8,synthetic_time_series
+2023-04-01,Sheikh Zayed,Beverly Hills,114.175,26189.85,0.01621,100.48,85.59,synthetic_time_series
+2023-05-01,Sheikh Zayed,Beverly Hills,115.981,26604.07,0.01582,99.31,84.45,synthetic_time_series
+2023-06-01,Sheikh Zayed,Beverly Hills,118.905,27274.68,0.02521,99.77,84.51,synthetic_time_series
+2023-07-01,Sheikh Zayed,Beverly Hills,120.899,27732.1,0.01677,99.29,86.8,synthetic_time_series
+2023-08-01,Sheikh Zayed,Beverly Hills,123.512,28331.51,0.02161,98.56,86.55,synthetic_time_series
+2023-09-01,Sheikh Zayed,Beverly Hills,127.001,29131.76,0.02825,98.45,85.18,synthetic_time_series
+2023-10-01,Sheikh Zayed,Beverly Hills,130.341,29897.98,0.0263,98.33,85.1,synthetic_time_series
+2023-11-01,Sheikh Zayed,Beverly Hills,132.996,30507.08,0.02037,98.42,85.26,synthetic_time_series
+2023-12-01,Sheikh Zayed,Beverly Hills,135.344,31045.62,0.01765,99.8,84.83,synthetic_time_series
+2024-01-01,Sheikh Zayed,Beverly Hills,138.406,31747.85,0.02262,99.66,84.23,synthetic_time_series
+2024-02-01,Sheikh Zayed,Beverly Hills,140.84,32306.34,0.01759,97.54,84,synthetic_time_series
+2024-03-01,Sheikh Zayed,Beverly Hills,147.703,33880.43,0.04872,96.61,84.15,synthetic_time_series
+2024-04-01,Sheikh Zayed,Beverly Hills,154.049,35336.18,0.04297,97.09,85.84,synthetic_time_series
+2024-05-01,Sheikh Zayed,Beverly Hills,158.169,36281.13,0.02674,98.91,84.43,synthetic_time_series
+2024-06-01,Sheikh Zayed,Beverly Hills,160.294,36768.72,0.01344,99.5,84.56,synthetic_time_series
+2024-07-01,Sheikh Zayed,Beverly Hills,161.823,37119.31,0.00954,100.14,83.5,synthetic_time_series
+2024-08-01,Sheikh Zayed,Beverly Hills,164.667,37771.73,0.01758,99.92,83.93,synthetic_time_series
+2024-09-01,Sheikh Zayed,Beverly Hills,166.62,38219.83,0.01186,100.13,82.11,synthetic_time_series
+2024-10-01,Sheikh Zayed,Beverly Hills,169.847,38959.89,0.01936,100.79,83.64,synthetic_time_series
+2024-11-01,Sheikh Zayed,Beverly Hills,171.698,39384.54,0.0109,100.6,84.05,synthetic_time_series
+2024-12-01,Sheikh Zayed,Beverly Hills,173.591,39818.85,0.01103,102.52,84.05,synthetic_time_series
+2025-01-01,Sheikh Zayed,Beverly Hills,174.237,39966.93,0.00372,102.51,85.06,synthetic_time_series
+2025-02-01,Sheikh Zayed,Beverly Hills,177.074,40617.63,0.01628,101.45,85.5,synthetic_time_series
+2025-03-01,Sheikh Zayed,Beverly Hills,177.565,40730.25,0.00277,102.45,86.21,synthetic_time_series
+2025-04-01,Sheikh Zayed,Beverly Hills,180.156,41324.55,0.01459,102.04,87.21,synthetic_time_series
+2025-05-01,Sheikh Zayed,Beverly Hills,182.077,41765.4,0.01067,99.48,87.39,synthetic_time_series
+2025-06-01,Sheikh Zayed,Beverly Hills,184.053,42218.52,0.01085,100.1,87.62,synthetic_time_series
+2025-07-01,Sheikh Zayed,Beverly Hills,186.581,42798.46,0.01374,99.15,86.44,synthetic_time_series
+2025-08-01,Sheikh Zayed,Beverly Hills,188.007,43125.64,0.00764,99.16,86.76,synthetic_time_series
+2025-09-01,Sheikh Zayed,Beverly Hills,189.847,43547.61,0.00978,98.97,87.22,synthetic_time_series
+2025-10-01,Sheikh Zayed,Beverly Hills,190.947,43799.82,0.00579,101.19,85.96,synthetic_time_series
+2025-11-01,Sheikh Zayed,Beverly Hills,193.098,44293.35,0.01127,101.2,85.82,synthetic_time_series
+2025-12-01,Sheikh Zayed,Beverly Hills,196.365,45042.73,0.01692,101.81,84.67,synthetic_time_series
+2026-01-01,Sheikh Zayed,Beverly Hills,198.566,45547.65,0.01121,102.41,86.47,synthetic_time_series
+2026-02-01,Sheikh Zayed,Beverly Hills,199.251,45704.77,0.00345,104.75,85.88,synthetic_time_series
+2026-03-01,Sheikh Zayed,Beverly Hills,200.795,46058.81,0.00775,103.09,84.1,synthetic_time_series
+2026-04-01,Sheikh Zayed,Beverly Hills,201.977,46329.98,0.00589,103.1,83.82,synthetic_time_series
+2026-05-01,Sheikh Zayed,Beverly Hills,203.173,46604.3,0.00592,103.25,85.46,synthetic_time_series
+2026-06-01,Sheikh Zayed,Beverly Hills,205.704,47184.86,0.01246,102.42,84.73,synthetic_time_series
+2026-07-01,Sheikh Zayed,Beverly Hills,207.304,47551.85,0.00778,101.43,84.34,synthetic_time_series
+2026-08-01,Sheikh Zayed,Beverly Hills,208.793,47893.46,0.00718,101.93,85.28,synthetic_time_series
+2026-09-01,Sheikh Zayed,Beverly Hills,210.995,48398.65,0.01055,100.91,86.18,synthetic_time_series
+2026-10-01,Sheikh Zayed,Beverly Hills,213.617,49000,0.01242,103.55,88,synthetic_time_series
+2022-01-01,Sheikh Zayed,District 16,100,17071.45,,103.44,74.75,synthetic_time_series
+2022-02-01,Sheikh Zayed,District 16,100.167,17099.9,0.00167,102.6,77.5,synthetic_time_series
+2022-03-01,Sheikh Zayed,District 16,100.357,17132.41,0.0019,103.7,78.54,synthetic_time_series
+2022-04-01,Sheikh Zayed,District 16,100.919,17228.27,0.0056,102.76,76.8,synthetic_time_series
+2022-05-01,Sheikh Zayed,District 16,101.008,17243.45,0.00088,101.49,74.97,synthetic_time_series
+2022-06-01,Sheikh Zayed,District 16,102.218,17450.13,0.01199,101.3,78.1,synthetic_time_series
+2022-07-01,Sheikh Zayed,District 16,103.399,17651.64,0.01155,100.48,76.9,synthetic_time_series
+2022-08-01,Sheikh Zayed,District 16,104.815,17893.48,0.0137,99.53,77.45,synthetic_time_series
+2022-09-01,Sheikh Zayed,District 16,106.02,18099.19,0.0115,98.12,76.05,synthetic_time_series
+2022-10-01,Sheikh Zayed,District 16,107.465,18345.77,0.01362,97.7,75.2,synthetic_time_series
+2022-11-01,Sheikh Zayed,District 16,108.341,18495.34,0.00815,98.71,75.29,synthetic_time_series
+2022-12-01,Sheikh Zayed,District 16,108.541,18529.54,0.00185,100.77,74.69,synthetic_time_series
+2023-01-01,Sheikh Zayed,District 16,110.051,18787.31,0.01391,99.54,73.59,synthetic_time_series
+2023-02-01,Sheikh Zayed,District 16,112.211,19156.1,0.01963,98.99,72.09,synthetic_time_series
+2023-03-01,Sheikh Zayed,District 16,113.751,19418.96,0.01372,98.75,71.78,synthetic_time_series
+2023-04-01,Sheikh Zayed,District 16,115.091,19647.72,0.01178,97.14,71.11,synthetic_time_series
+2023-05-01,Sheikh Zayed,District 16,116.557,19897.9,0.01273,96.82,72.59,synthetic_time_series
+2023-06-01,Sheikh Zayed,District 16,119.055,20324.34,0.02143,96.65,73.28,synthetic_time_series
+2023-07-01,Sheikh Zayed,District 16,122.195,20860.41,0.02638,97.59,74.41,synthetic_time_series
+2023-08-01,Sheikh Zayed,District 16,125.544,21432.24,0.02741,98.41,73.36,synthetic_time_series
+2023-09-01,Sheikh Zayed,District 16,128.46,21930,0.02323,97.88,73.23,synthetic_time_series
+2023-10-01,Sheikh Zayed,District 16,131.693,22481.83,0.02516,98.7,72.47,synthetic_time_series
+2023-11-01,Sheikh Zayed,District 16,134.758,23005.21,0.02328,100.75,74.89,synthetic_time_series
+2023-12-01,Sheikh Zayed,District 16,138.633,23666.61,0.02875,99.69,78.08,synthetic_time_series
+2024-01-01,Sheikh Zayed,District 16,142.097,24257.97,0.02499,100.43,77.49,synthetic_time_series
+2024-02-01,Sheikh Zayed,District 16,145.749,24881.4,0.0257,100.82,78.09,synthetic_time_series
+2024-03-01,Sheikh Zayed,District 16,155.975,26627.14,0.07016,101.37,79.22,synthetic_time_series
+2024-04-01,Sheikh Zayed,District 16,162.23,27695.02,0.0401,100.97,79.55,synthetic_time_series
+2024-05-01,Sheikh Zayed,District 16,165.038,28174.33,0.01731,99.64,78.51,synthetic_time_series
+2024-06-01,Sheikh Zayed,District 16,166.033,28344.26,0.00603,99.99,78.02,synthetic_time_series
+2024-07-01,Sheikh Zayed,District 16,168.49,28763.65,0.0148,99.49,79.46,synthetic_time_series
+2024-08-01,Sheikh Zayed,District 16,168.656,28791.94,0.00098,99.88,79.86,synthetic_time_series
+2024-09-01,Sheikh Zayed,District 16,170.255,29064.96,0.00948,98.64,78.14,synthetic_time_series
+2024-10-01,Sheikh Zayed,District 16,172.239,29403.7,0.01165,98.8,77.47,synthetic_time_series
+2024-11-01,Sheikh Zayed,District 16,172.473,29443.64,0.00136,98.64,78.54,synthetic_time_series
+2024-12-01,Sheikh Zayed,District 16,172.693,29481.25,0.00128,97.65,79.81,synthetic_time_series
+2025-01-01,Sheikh Zayed,District 16,173.115,29553.22,0.00244,96.81,79.48,synthetic_time_series
+2025-02-01,Sheikh Zayed,District 16,175.058,29884.91,0.01122,95.61,80.27,synthetic_time_series
+2025-03-01,Sheikh Zayed,District 16,177.973,30382.59,0.01665,96.03,80.73,synthetic_time_series
+2025-04-01,Sheikh Zayed,District 16,180.705,30848.99,0.01535,97.52,79.4,synthetic_time_series
+2025-05-01,Sheikh Zayed,District 16,185.961,31746.22,0.02908,97.42,79.46,synthetic_time_series
+2025-06-01,Sheikh Zayed,District 16,187.824,32064.24,0.01002,97.29,81.08,synthetic_time_series
+2025-07-01,Sheikh Zayed,District 16,189.534,32356.21,0.00911,98.4,81.89,synthetic_time_series
+2025-08-01,Sheikh Zayed,District 16,189.842,32408.75,0.00162,98.09,82.8,synthetic_time_series
+2025-09-01,Sheikh Zayed,District 16,192.408,32846.78,0.01352,96.27,81.98,synthetic_time_series
+2025-10-01,Sheikh Zayed,District 16,198.14,33825.37,0.02979,97.17,80.51,synthetic_time_series
+2025-11-01,Sheikh Zayed,District 16,199.019,33975.41,0.00444,97.5,80.28,synthetic_time_series
+2025-12-01,Sheikh Zayed,District 16,199.883,34122.91,0.00434,95.79,81.29,synthetic_time_series
+2026-01-01,Sheikh Zayed,District 16,203.058,34664.99,0.01589,96.86,82.26,synthetic_time_series
+2026-02-01,Sheikh Zayed,District 16,204.388,34892.02,0.00655,98.35,81.13,synthetic_time_series
+2026-03-01,Sheikh Zayed,District 16,206.161,35194.61,0.00867,99.08,80.46,synthetic_time_series
+2026-04-01,Sheikh Zayed,District 16,207.369,35400.85,0.00586,98.76,79.06,synthetic_time_series
+2026-05-01,Sheikh Zayed,District 16,207.853,35483.51,0.00233,99.25,78.28,synthetic_time_series
+2026-06-01,Sheikh Zayed,District 16,208.251,35551.44,0.00191,100.27,79.42,synthetic_time_series
+2026-07-01,Sheikh Zayed,District 16,210.872,35998.89,0.01259,100.69,78.99,synthetic_time_series
+2026-08-01,Sheikh Zayed,District 16,214.433,36606.74,0.01689,100.45,80.11,synthetic_time_series
+2026-09-01,Sheikh Zayed,District 16,216.596,36976.14,0.01009,99.45,81.3,synthetic_time_series
+2026-10-01,Sheikh Zayed,District 16,216.736,37000,0.00065,99.76,82,synthetic_time_series
+2022-01-01,6th of October,Dreamland,100,15702.39,,100.4,75.49,synthetic_time_series
+2022-02-01,6th of October,Dreamland,100.757,15821.25,0.00757,100.71,75.11,synthetic_time_series
+2022-03-01,6th of October,Dreamland,101.955,16009.38,0.01189,99.78,74.83,synthetic_time_series
+2022-04-01,6th of October,Dreamland,102.954,16166.21,0.0098,100.78,73,synthetic_time_series
+2022-05-01,6th of October,Dreamland,104.486,16406.76,0.01488,101.58,74.78,synthetic_time_series
+2022-06-01,6th of October,Dreamland,104.479,16405.68,-7e-05,102.95,74.98,synthetic_time_series
+2022-07-01,6th of October,Dreamland,105.135,16508.66,0.00628,101.94,76.02,synthetic_time_series
+2022-08-01,6th of October,Dreamland,105.583,16579.08,0.00427,102.79,77.56,synthetic_time_series
+2022-09-01,6th of October,Dreamland,105.574,16577.66,-9e-05,103.81,77.41,synthetic_time_series
+2022-10-01,6th of October,Dreamland,105.829,16617.7,0.00242,104.84,77.81,synthetic_time_series
+2022-11-01,6th of October,Dreamland,105.519,16568.94,-0.00293,102.05,75.96,synthetic_time_series
+2022-12-01,6th of October,Dreamland,106.671,16749.88,0.01092,102.69,74.57,synthetic_time_series
+2023-01-01,6th of October,Dreamland,108.77,17079.56,0.01968,101.28,75.92,synthetic_time_series
+2023-02-01,6th of October,Dreamland,110.346,17327,0.01449,102.09,76.56,synthetic_time_series
+2023-03-01,6th of October,Dreamland,112.693,17695.56,0.02127,101.5,78.67,synthetic_time_series
+2023-04-01,6th of October,Dreamland,114.633,18000.09,0.01721,101.73,78.5,synthetic_time_series
+2023-05-01,6th of October,Dreamland,116.004,18215.46,0.01197,102.9,78.14,synthetic_time_series
+2023-06-01,6th of October,Dreamland,117.823,18501.01,0.01568,101.81,78.74,synthetic_time_series
+2023-07-01,6th of October,Dreamland,119.687,18793.72,0.01582,101.44,77.63,synthetic_time_series
+2023-08-01,6th of October,Dreamland,121.758,19118.97,0.01731,101.29,77.19,synthetic_time_series
+2023-09-01,6th of October,Dreamland,124.225,19506.27,0.02026,101.22,76.32,synthetic_time_series
+2023-10-01,6th of October,Dreamland,126.562,19873.24,0.01881,100.5,76.25,synthetic_time_series
+2023-11-01,6th of October,Dreamland,127.332,19994.13,0.00608,99.98,76.11,synthetic_time_series
+2023-12-01,6th of October,Dreamland,129.367,20313.66,0.01598,100.82,76.41,synthetic_time_series
+2024-01-01,6th of October,Dreamland,131.864,20705.81,0.0193,100.01,76.59,synthetic_time_series
+2024-02-01,6th of October,Dreamland,133.234,20920.97,0.01039,100.61,75.14,synthetic_time_series
+2024-03-01,6th of October,Dreamland,139.128,21846.42,0.04424,99,74.15,synthetic_time_series
+2024-04-01,6th of October,Dreamland,142.884,22436.23,0.027,101.78,72.22,synthetic_time_series
+2024-05-01,6th of October,Dreamland,144.144,22634.08,0.00882,103.18,72.74,synthetic_time_series
+2024-06-01,6th of October,Dreamland,146.54,23010.33,0.01662,103.53,73.92,synthetic_time_series
+2024-07-01,6th of October,Dreamland,148.478,23314.64,0.01322,103.26,73.23,synthetic_time_series
+2024-08-01,6th of October,Dreamland,150.38,23613.26,0.01281,101.31,73.27,synthetic_time_series
+2024-09-01,6th of October,Dreamland,153.83,24155.03,0.02294,99.99,72.99,synthetic_time_series
+2024-10-01,6th of October,Dreamland,157.177,24680.58,0.02176,99.41,73.99,synthetic_time_series
+2024-11-01,6th of October,Dreamland,157.928,24798.45,0.00478,102.25,73.48,synthetic_time_series
+2024-12-01,6th of October,Dreamland,157.916,24796.53,-8e-05,101.75,71.85,synthetic_time_series
+2025-01-01,6th of October,Dreamland,158.418,24875.33,0.00318,99.09,71.82,synthetic_time_series
+2025-02-01,6th of October,Dreamland,159.429,25034.13,0.00638,99.32,70.26,synthetic_time_series
+2025-03-01,6th of October,Dreamland,162.65,25539.86,0.0202,101.34,69.97,synthetic_time_series
+2025-04-01,6th of October,Dreamland,166.269,26108.21,0.02225,103.69,71.88,synthetic_time_series
+2025-05-01,6th of October,Dreamland,169.519,26618.5,0.01954,104.72,73.12,synthetic_time_series
+2025-06-01,6th of October,Dreamland,171.723,26964.55,0.013,104.81,73,synthetic_time_series
+2025-07-01,6th of October,Dreamland,171.783,26973.95,0.00035,105.46,74.87,synthetic_time_series
+2025-08-01,6th of October,Dreamland,170.546,26779.79,-0.0072,106.52,75.47,synthetic_time_series
+2025-09-01,6th of October,Dreamland,171.589,26943.58,0.00612,106.23,76.22,synthetic_time_series
+2025-10-01,6th of October,Dreamland,174.053,27330.42,0.01436,103.41,76.35,synthetic_time_series
+2025-11-01,6th of October,Dreamland,176.483,27712.06,0.01396,101.72,76.35,synthetic_time_series
+2025-12-01,6th of October,Dreamland,177.571,27882.94,0.00617,100.58,75.99,synthetic_time_series
+2026-01-01,6th of October,Dreamland,179.775,28229.03,0.01241,98.55,76.48,synthetic_time_series
+2026-02-01,6th of October,Dreamland,181.478,28496.41,0.00947,97.86,76.28,synthetic_time_series
+2026-03-01,6th of October,Dreamland,184.601,28986.77,0.01721,97.85,77.16,synthetic_time_series
+2026-04-01,6th of October,Dreamland,186.065,29216.67,0.00793,95.72,78.08,synthetic_time_series
+2026-05-01,6th of October,Dreamland,187.081,29376.15,0.00546,95.65,78,synthetic_time_series
+2026-06-01,6th of October,Dreamland,188.405,29584.07,0.00708,96.01,76.89,synthetic_time_series
+2026-07-01,6th of October,Dreamland,188.29,29566.09,-0.00061,94.63,78.29,synthetic_time_series
+2026-08-01,6th of October,Dreamland,189.497,29755.52,0.00641,93.84,78.73,synthetic_time_series
+2026-09-01,6th of October,Dreamland,190.892,29974.65,0.00736,93.48,80.36,synthetic_time_series
+2026-10-01,6th of October,Dreamland,191.054,30000,0.00085,95.04,80,synthetic_time_series
+2022-01-01,6th of October,October Gardens,100,11606.61,,101.16,68.8,synthetic_time_series
+2022-02-01,6th of October,October Gardens,100.462,11660.19,0.00462,102.34,69.95,synthetic_time_series
+2022-03-01,6th of October,October Gardens,101.445,11774.3,0.00979,101.46,69.17,synthetic_time_series
+2022-04-01,6th of October,October Gardens,102.795,11930.97,0.01331,102.08,69.61,synthetic_time_series
+2022-05-01,6th of October,October Gardens,103.528,12016.09,0.00713,103.11,69.39,synthetic_time_series
+2022-06-01,6th of October,October Gardens,103.259,11984.89,-0.0026,101.53,69.36,synthetic_time_series
+2022-07-01,6th of October,October Gardens,103.159,11973.23,-0.00097,102.65,69.16,synthetic_time_series
+2022-08-01,6th of October,October Gardens,104.068,12078.74,0.00881,102.15,69.13,synthetic_time_series
+2022-09-01,6th of October,October Gardens,104.534,12132.87,0.00448,103.53,71.6,synthetic_time_series
+2022-10-01,6th of October,October Gardens,104.845,12168.93,0.00297,104.23,72.04,synthetic_time_series
+2022-11-01,6th of October,October Gardens,105.416,12235.27,0.00545,104.55,72.63,synthetic_time_series
+2022-12-01,6th of October,October Gardens,106.081,12312.44,0.00631,102.67,72.57,synthetic_time_series
+2023-01-01,6th of October,October Gardens,107.16,12437.64,0.01017,103.35,71.24,synthetic_time_series
+2023-02-01,6th of October,October Gardens,108.206,12559.03,0.00976,102.72,71.49,synthetic_time_series
+2023-03-01,6th of October,October Gardens,111.828,12979.39,0.03347,102.52,73.17,synthetic_time_series
+2023-04-01,6th of October,October Gardens,113.413,13163.37,0.01418,101.45,74.31,synthetic_time_series
+2023-05-01,6th of October,October Gardens,115.945,13457.25,0.02233,104.07,72.64,synthetic_time_series
+2023-06-01,6th of October,October Gardens,118.491,13752.83,0.02196,103.08,74.35,synthetic_time_series
+2023-07-01,6th of October,October Gardens,120.314,13964.4,0.01538,102.92,73.13,synthetic_time_series
+2023-08-01,6th of October,October Gardens,122.332,14198.6,0.01677,103.25,73.2,synthetic_time_series
+2023-09-01,6th of October,October Gardens,123.782,14366.9,0.01185,101.21,72.74,synthetic_time_series
+2023-10-01,6th of October,October Gardens,126.007,14625.12,0.01797,99.91,72.02,synthetic_time_series
+2023-11-01,6th of October,October Gardens,128.062,14863.69,0.01631,100.16,72.02,synthetic_time_series
+2023-12-01,6th of October,October Gardens,131.077,15213.57,0.02354,100.76,71.13,synthetic_time_series
+2024-01-01,6th of October,October Gardens,133.136,15452.6,0.01571,100.85,71.11,synthetic_time_series
+2024-02-01,6th of October,October Gardens,134.138,15568.92,0.00753,100.03,70.34,synthetic_time_series
+2024-03-01,6th of October,October Gardens,138.098,16028.53,0.02952,101.35,69.69,synthetic_time_series
+2024-04-01,6th of October,October Gardens,142.01,16482.6,0.02833,101.33,68.5,synthetic_time_series
+2024-05-01,6th of October,October Gardens,146.3,16980.49,0.03021,100.56,66.91,synthetic_time_series
+2024-06-01,6th of October,October Gardens,149.843,17391.66,0.02421,99.9,68.21,synthetic_time_series
+2024-07-01,6th of October,October Gardens,151.268,17557.06,0.00951,99.92,68.3,synthetic_time_series
+2024-08-01,6th of October,October Gardens,152.811,17736.16,0.0102,101.42,68.89,synthetic_time_series
+2024-09-01,6th of October,October Gardens,155.699,18071.43,0.0189,102.57,71.08,synthetic_time_series
+2024-10-01,6th of October,October Gardens,156.162,18125.14,0.00297,100.95,72.9,synthetic_time_series
+2024-11-01,6th of October,October Gardens,158.14,18354.74,0.01267,99.53,72.89,synthetic_time_series
+2024-12-01,6th of October,October Gardens,158.753,18425.9,0.00388,99.77,72.56,synthetic_time_series
+2025-01-01,6th of October,October Gardens,159.681,18533.6,0.00584,99.43,71.2,synthetic_time_series
+2025-02-01,6th of October,October Gardens,161.457,18739.69,0.01112,98.44,71.25,synthetic_time_series
+2025-03-01,6th of October,October Gardens,162.774,18892.56,0.00816,99.29,71.57,synthetic_time_series
+2025-04-01,6th of October,October Gardens,164.469,19089.33,0.01042,101.15,69.79,synthetic_time_series
+2025-05-01,6th of October,October Gardens,166.915,19373.21,0.01487,100.95,70.43,synthetic_time_series
+2025-06-01,6th of October,October Gardens,169.071,19623.46,0.01292,99.91,72.08,synthetic_time_series
+2025-07-01,6th of October,October Gardens,172.354,20004.41,0.01941,100,71.03,synthetic_time_series
+2025-08-01,6th of October,October Gardens,174.774,20285.33,0.01404,98.53,69.76,synthetic_time_series
+2025-09-01,6th of October,October Gardens,176.554,20491.97,0.01019,97.98,69.62,synthetic_time_series
+2025-10-01,6th of October,October Gardens,179.606,20846.19,0.01729,97.34,69.67,synthetic_time_series
+2025-11-01,6th of October,October Gardens,183.461,21293.58,0.02146,95.9,70.22,synthetic_time_series
+2025-12-01,6th of October,October Gardens,185.899,21576.6,0.01329,96.02,71.52,synthetic_time_series
+2026-01-01,6th of October,October Gardens,188.742,21906.56,0.01529,96.19,70.78,synthetic_time_series
+2026-02-01,6th of October,October Gardens,188.755,21908.12,7e-05,97.81,71.05,synthetic_time_series
+2026-03-01,6th of October,October Gardens,191.558,22233.37,0.01485,98.11,71.75,synthetic_time_series
+2026-04-01,6th of October,October Gardens,193.774,22490.62,0.01157,97.88,74.1,synthetic_time_series
+2026-05-01,6th of October,October Gardens,196.198,22771.96,0.01251,99.12,74,synthetic_time_series
+2026-06-01,6th of October,October Gardens,197.107,22877.43,0.00463,98.88,72.9,synthetic_time_series
+2026-07-01,6th of October,October Gardens,196.685,22828.51,-0.00214,98.36,71.98,synthetic_time_series
+2026-08-01,6th of October,October Gardens,197.528,22926.36,0.00429,96.67,72.1,synthetic_time_series
+2026-09-01,6th of October,October Gardens,198.322,23018.48,0.00402,98.65,73.73,synthetic_time_series
+2026-10-01,6th of October,October Gardens,198.163,23000,-0.0008,99.19,74,synthetic_time_series
+2022-01-01,New Administrative Capital,R7,100,15476.64,,97.4,74.8,synthetic_time_series
+2022-02-01,New Administrative Capital,R7,100.851,15608.37,0.00851,97.43,74.24,synthetic_time_series
+2022-03-01,New Administrative Capital,R7,101.972,15781.8,0.01111,98.72,74.24,synthetic_time_series
+2022-04-01,New Administrative Capital,R7,102.474,15859.6,0.00493,98.1,74.84,synthetic_time_series
+2022-05-01,New Administrative Capital,R7,102.47,15858.95,-4e-05,98.09,75.37,synthetic_time_series
+2022-06-01,New Administrative Capital,R7,103.172,15967.52,0.00685,98.13,76.33,synthetic_time_series
+2022-07-01,New Administrative Capital,R7,103.857,16073.5,0.00664,98.44,77.67,synthetic_time_series
+2022-08-01,New Administrative Capital,R7,103.273,15983.24,-0.00562,99.54,78.46,synthetic_time_series
+2022-09-01,New Administrative Capital,R7,103.507,16019.47,0.00227,98.31,78.17,synthetic_time_series
+2022-10-01,New Administrative Capital,R7,104.516,16175.63,0.00975,96.28,79.18,synthetic_time_series
+2022-11-01,New Administrative Capital,R7,106.508,16483.86,0.01906,96.36,78.21,synthetic_time_series
+2022-12-01,New Administrative Capital,R7,107.667,16663.28,0.01088,97.29,77.25,synthetic_time_series
+2023-01-01,New Administrative Capital,R7,109.645,16969.42,0.01837,99.31,76.76,synthetic_time_series
+2023-02-01,New Administrative Capital,R7,110.125,17043.67,0.00438,100.97,77.1,synthetic_time_series
+2023-03-01,New Administrative Capital,R7,112.107,17350.42,0.018,99.35,77.55,synthetic_time_series
+2023-04-01,New Administrative Capital,R7,113.185,17517.27,0.00962,98,75.68,synthetic_time_series
+2023-05-01,New Administrative Capital,R7,116.091,17967,0.02567,99.78,75.19,synthetic_time_series
+2023-06-01,New Administrative Capital,R7,119.352,18471.64,0.02809,99.55,73.35,synthetic_time_series
+2023-07-01,New Administrative Capital,R7,122.21,18913.94,0.02394,100.7,73.52,synthetic_time_series
+2023-08-01,New Administrative Capital,R7,124.668,19294.34,0.02011,99.76,73.8,synthetic_time_series
+2023-09-01,New Administrative Capital,R7,128.074,19821.62,0.02733,100.33,73.53,synthetic_time_series
+2023-10-01,New Administrative Capital,R7,131.126,20293.92,0.02383,100.41,73.43,synthetic_time_series
+2023-11-01,New Administrative Capital,R7,134.109,20755.55,0.02275,101.32,75.06,synthetic_time_series
+2023-12-01,New Administrative Capital,R7,134.853,20870.73,0.00555,101.8,75.07,synthetic_time_series
+2024-01-01,New Administrative Capital,R7,135.422,20958.85,0.00422,104.18,76.45,synthetic_time_series
+2024-02-01,New Administrative Capital,R7,137.687,21309.28,0.01672,102.57,76.58,synthetic_time_series
+2024-03-01,New Administrative Capital,R7,147.326,22801.1,0.07001,103.5,76.3,synthetic_time_series
+2024-04-01,New Administrative Capital,R7,153.083,23692.15,0.03908,103.44,75.93,synthetic_time_series
+2024-05-01,New Administrative Capital,R7,156.374,24201.51,0.0215,104.43,75.74,synthetic_time_series
+2024-06-01,New Administrative Capital,R7,160.457,24833.33,0.02611,103.39,76.68,synthetic_time_series
+2024-07-01,New Administrative Capital,R7,163.678,25331.87,0.02008,102.66,76.18,synthetic_time_series
+2024-08-01,New Administrative Capital,R7,165.139,25558.03,0.00893,101.35,74.65,synthetic_time_series
+2024-09-01,New Administrative Capital,R7,169.179,26183.17,0.02446,101.67,73.64,synthetic_time_series
+2024-10-01,New Administrative Capital,R7,171.678,26569.98,0.01477,100.59,74.11,synthetic_time_series
+2024-11-01,New Administrative Capital,R7,173.363,26830.79,0.00982,101.22,73.83,synthetic_time_series
+2024-12-01,New Administrative Capital,R7,174.889,27066.93,0.0088,101.68,74.7,synthetic_time_series
+2025-01-01,New Administrative Capital,R7,176.12,27257.51,0.00704,101.63,74.3,synthetic_time_series
+2025-02-01,New Administrative Capital,R7,178.911,27689.36,0.01584,100.3,75.85,synthetic_time_series
+2025-03-01,New Administrative Capital,R7,181.959,28161.17,0.01704,100.92,76.41,synthetic_time_series
+2025-04-01,New Administrative Capital,R7,184.36,28532.7,0.01319,100.61,76.73,synthetic_time_series
+2025-05-01,New Administrative Capital,R7,186.479,28860.71,0.0115,101.17,78.61,synthetic_time_series
+2025-06-01,New Administrative Capital,R7,187.833,29070.27,0.00726,99.98,78.44,synthetic_time_series
+2025-07-01,New Administrative Capital,R7,190.387,29465.54,0.0136,99.58,77.24,synthetic_time_series
+2025-08-01,New Administrative Capital,R7,193.94,30015.33,0.01866,99.54,77.72,synthetic_time_series
+2025-09-01,New Administrative Capital,R7,197.339,30541.49,0.01753,99.89,77.08,synthetic_time_series
+2025-10-01,New Administrative Capital,R7,201.003,31108.56,0.01857,99.43,77.35,synthetic_time_series
+2025-11-01,New Administrative Capital,R7,203.179,31445.33,0.01083,100.01,76.35,synthetic_time_series
+2025-12-01,New Administrative Capital,R7,204.671,31676.2,0.00734,100.03,75.59,synthetic_time_series
+2026-01-01,New Administrative Capital,R7,206.342,31934.83,0.00816,99.6,75.13,synthetic_time_series
+2026-02-01,New Administrative Capital,R7,208.3,32237.77,0.00949,101.12,75.8,synthetic_time_series
+2026-03-01,New Administrative Capital,R7,210.244,32538.68,0.00933,102.61,76.17,synthetic_time_series
+2026-04-01,New Administrative Capital,R7,213.644,33064.9,0.01617,102.27,76.61,synthetic_time_series
+2026-05-01,New Administrative Capital,R7,217.881,33720.59,0.01983,102.6,76.16,synthetic_time_series
+2026-06-01,New Administrative Capital,R7,221.728,34316.12,0.01766,104.17,77.05,synthetic_time_series
+2026-07-01,New Administrative Capital,R7,221.158,34227.89,-0.00257,106.06,77.12,synthetic_time_series
+2026-08-01,New Administrative Capital,R7,222.014,34360.24,0.00387,105.17,77.8,synthetic_time_series
+2026-09-01,New Administrative Capital,R7,225.52,34902.87,0.01579,105.91,80.12,synthetic_time_series
+2026-10-01,New Administrative Capital,R7,226.147,35000,0.00278,106.44,80,synthetic_time_series
+2022-01-01,New Administrative Capital,R8,100,14457.81,,104.17,72,synthetic_time_series
+2022-02-01,New Administrative Capital,R8,100.587,14542.74,0.00587,103.22,72.87,synthetic_time_series
+2022-03-01,New Administrative Capital,R8,100.697,14558.63,0.00109,101.93,73.38,synthetic_time_series
+2022-04-01,New Administrative Capital,R8,101.516,14676.98,0.00813,101.67,73.67,synthetic_time_series
+2022-05-01,New Administrative Capital,R8,101.116,14619.17,-0.00394,100.06,73.55,synthetic_time_series
+2022-06-01,New Administrative Capital,R8,100.739,14564.66,-0.00373,100.28,73.46,synthetic_time_series
+2022-07-01,New Administrative Capital,R8,101.457,14668.44,0.00713,100.39,72.95,synthetic_time_series
+2022-08-01,New Administrative Capital,R8,101.865,14727.47,0.00402,100.12,73.38,synthetic_time_series
+2022-09-01,New Administrative Capital,R8,102.594,14832.8,0.00715,102.12,74.09,synthetic_time_series
+2022-10-01,New Administrative Capital,R8,104.491,15107.13,0.01849,101.21,75.69,synthetic_time_series
+2022-11-01,New Administrative Capital,R8,106.13,15344.14,0.01569,99.59,76.7,synthetic_time_series
+2022-12-01,New Administrative Capital,R8,108.991,15757.74,0.02695,97.91,75.55,synthetic_time_series
+2023-01-01,New Administrative Capital,R8,112.273,16232.23,0.03011,99.76,76,synthetic_time_series
+2023-02-01,New Administrative Capital,R8,116.316,16816.7,0.03601,101.24,74.37,synthetic_time_series
+2023-03-01,New Administrative Capital,R8,120.469,17417.22,0.03571,103.79,74.36,synthetic_time_series
+2023-04-01,New Administrative Capital,R8,121.73,17599.47,0.01046,102.6,74.61,synthetic_time_series
+2023-05-01,New Administrative Capital,R8,124.226,17960.42,0.02051,101.68,74.89,synthetic_time_series
+2023-06-01,New Administrative Capital,R8,125.353,18123.23,0.00906,103.16,73.52,synthetic_time_series
+2023-07-01,New Administrative Capital,R8,127.083,18373.41,0.0138,103.16,74.99,synthetic_time_series
+2023-08-01,New Administrative Capital,R8,130.588,18880.19,0.02758,102.67,75.64,synthetic_time_series
+2023-09-01,New Administrative Capital,R8,133.182,19255.27,0.01987,101.76,75.59,synthetic_time_series
+2023-10-01,New Administrative Capital,R8,137.083,19819.16,0.02929,103.79,76.31,synthetic_time_series
+2023-11-01,New Administrative Capital,R8,140.248,20276.79,0.02309,102.73,76.24,synthetic_time_series
+2023-12-01,New Administrative Capital,R8,143.65,20768.65,0.02426,103.39,76.13,synthetic_time_series
+2024-01-01,New Administrative Capital,R8,147.816,21370.95,0.029,102.93,75.85,synthetic_time_series
+2024-02-01,New Administrative Capital,R8,150.409,21745.84,0.01754,104.06,75.13,synthetic_time_series
+2024-03-01,New Administrative Capital,R8,159.681,23086.41,0.06165,103.68,75.09,synthetic_time_series
+2024-04-01,New Administrative Capital,R8,164.939,23846.51,0.03292,102.7,75.19,synthetic_time_series
+2024-05-01,New Administrative Capital,R8,167.044,24150.83,0.01276,103.36,74.86,synthetic_time_series
+2024-06-01,New Administrative Capital,R8,169.448,24498.44,0.01439,102.93,73.66,synthetic_time_series
+2024-07-01,New Administrative Capital,R8,172.813,24985.04,0.01986,100.16,73.96,synthetic_time_series
+2024-08-01,New Administrative Capital,R8,175.355,25352.49,0.01471,100.58,73.08,synthetic_time_series
+2024-09-01,New Administrative Capital,R8,179.206,25909.27,0.02196,100.7,74.68,synthetic_time_series
+2024-10-01,New Administrative Capital,R8,180.968,26164.01,0.00983,100.9,75.5,synthetic_time_series
+2024-11-01,New Administrative Capital,R8,183.423,26518.98,0.01357,102.12,74.27,synthetic_time_series
+2024-12-01,New Administrative Capital,R8,185.438,26810.21,0.01098,102.23,73.93,synthetic_time_series
+2025-01-01,New Administrative Capital,R8,188.274,27220.36,0.0153,100.42,73.57,synthetic_time_series
+2025-02-01,New Administrative Capital,R8,189.934,27460.34,0.00882,100.02,74.15,synthetic_time_series
+2025-03-01,New Administrative Capital,R8,193.668,28000.09,0.01966,100.15,73.12,synthetic_time_series
+2025-04-01,New Administrative Capital,R8,193.952,28041.18,0.00147,101.01,73.52,synthetic_time_series
+2025-05-01,New Administrative Capital,R8,194.544,28126.85,0.00306,99.91,72.09,synthetic_time_series
+2025-06-01,New Administrative Capital,R8,196.674,28434.81,0.01095,100.32,71.44,synthetic_time_series
+2025-07-01,New Administrative Capital,R8,197.465,28549.04,0.00402,99.87,72.6,synthetic_time_series
+2025-08-01,New Administrative Capital,R8,199.386,28826.79,0.00973,101.54,71.36,synthetic_time_series
+2025-09-01,New Administrative Capital,R8,202.028,29208.84,0.01325,102.21,73.6,synthetic_time_series
+2025-10-01,New Administrative Capital,R8,205.253,29675.05,0.01596,103.42,73.42,synthetic_time_series
+2025-11-01,New Administrative Capital,R8,208.96,30211.07,0.01806,102.94,75.53,synthetic_time_series
+2025-12-01,New Administrative Capital,R8,212.786,30764.16,0.01831,99.66,75,synthetic_time_series
+2026-01-01,New Administrative Capital,R8,213.713,30898.23,0.00436,99.54,74.73,synthetic_time_series
+2026-02-01,New Administrative Capital,R8,215.756,31193.63,0.00956,98.47,75.31,synthetic_time_series
+2026-03-01,New Administrative Capital,R8,219.554,31742.73,0.0176,98.96,76.04,synthetic_time_series
+2026-04-01,New Administrative Capital,R8,221.406,32010.49,0.00844,99.15,77.83,synthetic_time_series
+2026-05-01,New Administrative Capital,R8,223.198,32269.6,0.00809,99.06,78.01,synthetic_time_series
+2026-06-01,New Administrative Capital,R8,221.056,31959.88,-0.0096,99.15,77.7,synthetic_time_series
+2026-07-01,New Administrative Capital,R8,221.305,31995.92,0.00113,100.02,76.73,synthetic_time_series
+2026-08-01,New Administrative Capital,R8,222.359,32148.23,0.00476,101.5,77.19,synthetic_time_series
+2026-09-01,New Administrative Capital,R8,222.33,32144.11,-0.00013,103.07,78.31,synthetic_time_series
+2026-10-01,New Administrative Capital,R8,221.334,32000,-0.00448,103.08,79,synthetic_time_series
+2022-01-01,Mokattam,Hadayek El Ahram,100,13031.61,,100.67,67.72,synthetic_time_series
+2022-02-01,Mokattam,Hadayek El Ahram,99.136,12919.01,-0.00864,98.92,67.78,synthetic_time_series
+2022-03-01,Mokattam,Hadayek El Ahram,98.954,12895.25,-0.00184,99.46,67.72,synthetic_time_series
+2022-04-01,Mokattam,Hadayek El Ahram,99.319,12942.89,0.00369,97.96,66.69,synthetic_time_series
+2022-05-01,Mokattam,Hadayek El Ahram,99.582,12977.08,0.00264,97.35,67.21,synthetic_time_series
+2022-06-01,Mokattam,Hadayek El Ahram,100.562,13104.84,0.00985,99.39,67.69,synthetic_time_series
+2022-07-01,Mokattam,Hadayek El Ahram,101.846,13272.14,0.01277,100.15,66.91,synthetic_time_series
+2022-08-01,Mokattam,Hadayek El Ahram,101.984,13290.13,0.00136,99.64,66.63,synthetic_time_series
+2022-09-01,Mokattam,Hadayek El Ahram,101.796,13265.65,-0.00184,101.3,66.4,synthetic_time_series
+2022-10-01,Mokattam,Hadayek El Ahram,102.476,13354.3,0.00668,101.7,65.6,synthetic_time_series
+2022-11-01,Mokattam,Hadayek El Ahram,105.33,13726.19,0.02785,100.64,65.47,synthetic_time_series
+2022-12-01,Mokattam,Hadayek El Ahram,107.453,14002.79,0.02015,102.7,64.94,synthetic_time_series
+2023-01-01,Mokattam,Hadayek El Ahram,108.412,14127.8,0.00893,102.4,67.22,synthetic_time_series
+2023-02-01,Mokattam,Hadayek El Ahram,109.874,14318.38,0.01349,100.5,69.28,synthetic_time_series
+2023-03-01,Mokattam,Hadayek El Ahram,111.277,14501.12,0.01276,100.73,68.8,synthetic_time_series
+2023-04-01,Mokattam,Hadayek El Ahram,114.362,14903.16,0.02772,100.46,68.84,synthetic_time_series
+2023-05-01,Mokattam,Hadayek El Ahram,118.073,15386.81,0.03245,99.36,70.27,synthetic_time_series
+2023-06-01,Mokattam,Hadayek El Ahram,122.034,15903.02,0.03355,99.9,69.33,synthetic_time_series
+2023-07-01,Mokattam,Hadayek El Ahram,124.987,16287.87,0.0242,100.95,68.45,synthetic_time_series
+2023-08-01,Mokattam,Hadayek El Ahram,125.858,16401.31,0.00696,101.71,68.35,synthetic_time_series
+2023-09-01,Mokattam,Hadayek El Ahram,126.849,16530.42,0.00787,102.56,68.26,synthetic_time_series
+2023-10-01,Mokattam,Hadayek El Ahram,127.233,16580.49,0.00303,103.68,67.63,synthetic_time_series
+2023-11-01,Mokattam,Hadayek El Ahram,129.414,16864.77,0.01715,103.29,67.82,synthetic_time_series
+2023-12-01,Mokattam,Hadayek El Ahram,131.663,17157.85,0.01738,105.17,67.78,synthetic_time_series
+2024-01-01,Mokattam,Hadayek El Ahram,133.474,17393.84,0.01375,104.43,67.03,synthetic_time_series
+2024-02-01,Mokattam,Hadayek El Ahram,136.397,17774.72,0.0219,105,66.68,synthetic_time_series
+2024-03-01,Mokattam,Hadayek El Ahram,141.755,18472.91,0.03928,104.54,67.99,synthetic_time_series
+2024-04-01,Mokattam,Hadayek El Ahram,143.743,18731.98,0.01402,103.46,68.08,synthetic_time_series
+2024-05-01,Mokattam,Hadayek El Ahram,145.09,18907.52,0.00937,101.43,67.87,synthetic_time_series
+2024-06-01,Mokattam,Hadayek El Ahram,147.953,19280.59,0.01973,100.65,67.1,synthetic_time_series
+2024-07-01,Mokattam,Hadayek El Ahram,149.014,19418.88,0.00717,100.68,67.6,synthetic_time_series
+2024-08-01,Mokattam,Hadayek El Ahram,150.361,19594.45,0.00904,101.86,68.59,synthetic_time_series
+2024-09-01,Mokattam,Hadayek El Ahram,150.928,19668.31,0.00377,100,68.44,synthetic_time_series
+2024-10-01,Mokattam,Hadayek El Ahram,151.44,19735.01,0.00339,100.67,69.27,synthetic_time_series
+2024-11-01,Mokattam,Hadayek El Ahram,153.55,20010.09,0.01394,102.64,68.37,synthetic_time_series
+2024-12-01,Mokattam,Hadayek El Ahram,156.145,20348.2,0.0169,105.47,68.41,synthetic_time_series
+2025-01-01,Mokattam,Hadayek El Ahram,156.652,20414.33,0.00325,104.5,67.99,synthetic_time_series
+2025-02-01,Mokattam,Hadayek El Ahram,158.592,20667.04,0.01238,102.96,67.85,synthetic_time_series
+2025-03-01,Mokattam,Hadayek El Ahram,160.183,20874.46,0.01004,102,66.29,synthetic_time_series
+2025-04-01,Mokattam,Hadayek El Ahram,162.729,21206.17,0.01589,102.75,68.17,synthetic_time_series
+2025-05-01,Mokattam,Hadayek El Ahram,163.347,21286.74,0.0038,103.66,67.82,synthetic_time_series
+2025-06-01,Mokattam,Hadayek El Ahram,162.4,21163.34,-0.0058,103.25,68.75,synthetic_time_series
+2025-07-01,Mokattam,Hadayek El Ahram,163.214,21269.42,0.00501,101.84,69.24,synthetic_time_series
+2025-08-01,Mokattam,Hadayek El Ahram,164.625,21453.26,0.00864,103.1,69.34,synthetic_time_series
+2025-09-01,Mokattam,Hadayek El Ahram,163.904,21359.29,-0.00438,102.75,69.77,synthetic_time_series
+2025-10-01,Mokattam,Hadayek El Ahram,164.28,21408.35,0.0023,103.53,70.67,synthetic_time_series
+2025-11-01,Mokattam,Hadayek El Ahram,167.93,21883.99,0.02222,102.86,72.14,synthetic_time_series
+2025-12-01,Mokattam,Hadayek El Ahram,171.921,22404.08,0.02377,104.22,72.19,synthetic_time_series
+2026-01-01,Mokattam,Hadayek El Ahram,174.601,22753.31,0.01559,101.62,72.52,synthetic_time_series
+2026-02-01,Mokattam,Hadayek El Ahram,172.827,22522.17,-0.01016,104.57,72.18,synthetic_time_series
+2026-03-01,Mokattam,Hadayek El Ahram,171.222,22313,-0.00929,102.56,74.48,synthetic_time_series
+2026-04-01,Mokattam,Hadayek El Ahram,172.932,22535.82,0.00999,102.79,74.24,synthetic_time_series
+2026-05-01,Mokattam,Hadayek El Ahram,175.127,22821.86,0.01269,105.25,74.34,synthetic_time_series
+2026-06-01,Mokattam,Hadayek El Ahram,176.731,23030.9,0.00916,107.39,74.12,synthetic_time_series
+2026-07-01,Mokattam,Hadayek El Ahram,178.763,23295.64,0.0115,106.19,74.15,synthetic_time_series
+2026-08-01,Mokattam,Hadayek El Ahram,178.81,23301.8,0.00026,106.63,74.06,synthetic_time_series
+2026-09-01,Mokattam,Hadayek El Ahram,176.54,23006.04,-0.01269,106.14,72.67,synthetic_time_series
+2026-10-01,Mokattam,Hadayek El Ahram,176.494,23000,-0.00026,107.37,72,synthetic_time_series
+2022-01-01,Mokattam,Mokattam Corniche,100,14193.99,,100.58,69.5,synthetic_time_series
+2022-02-01,Mokattam,Mokattam Corniche,99.808,14166.76,-0.00192,99.69,71.05,synthetic_time_series
+2022-03-01,Mokattam,Mokattam Corniche,100.285,14234.39,0.00477,98.67,70.5,synthetic_time_series
+2022-04-01,Mokattam,Mokattam Corniche,101.88,14460.84,0.01591,98.17,71.64,synthetic_time_series
+2022-05-01,Mokattam,Mokattam Corniche,103.379,14673.66,0.01472,98.17,72.01,synthetic_time_series
+2022-06-01,Mokattam,Mokattam Corniche,103.783,14730.91,0.0039,97.69,71.08,synthetic_time_series
+2022-07-01,Mokattam,Mokattam Corniche,103.523,14694.07,-0.0025,98.24,70.29,synthetic_time_series
+2022-08-01,Mokattam,Mokattam Corniche,103.489,14689.16,-0.00033,98.06,71.02,synthetic_time_series
+2022-09-01,Mokattam,Mokattam Corniche,103.136,14639.07,-0.00341,98.01,72.15,synthetic_time_series
+2022-10-01,Mokattam,Mokattam Corniche,103.481,14688.11,0.00335,99.67,72.76,synthetic_time_series
+2022-11-01,Mokattam,Mokattam Corniche,105.037,14908.9,0.01503,98.91,73.68,synthetic_time_series
+2022-12-01,Mokattam,Mokattam Corniche,105.526,14978.32,0.00466,98.96,73.59,synthetic_time_series
+2023-01-01,Mokattam,Mokattam Corniche,108.195,15357.15,0.02529,97.96,72.29,synthetic_time_series
+2023-02-01,Mokattam,Mokattam Corniche,110.973,15751.5,0.02568,98.92,72.27,synthetic_time_series
+2023-03-01,Mokattam,Mokattam Corniche,112.818,16013.4,0.01663,99.33,72.36,synthetic_time_series
+2023-04-01,Mokattam,Mokattam Corniche,115.862,16445.39,0.02698,98.8,71.65,synthetic_time_series
+2023-05-01,Mokattam,Mokattam Corniche,117.445,16670.11,0.01366,99.38,71.62,synthetic_time_series
+2023-06-01,Mokattam,Mokattam Corniche,118.399,16805.61,0.00813,99.48,71.26,synthetic_time_series
+2023-07-01,Mokattam,Mokattam Corniche,121.161,17197.56,0.02332,99.99,70.68,synthetic_time_series
+2023-08-01,Mokattam,Mokattam Corniche,123.339,17506.73,0.01798,99.43,70.76,synthetic_time_series
+2023-09-01,Mokattam,Mokattam Corniche,124.984,17740.21,0.01334,100.01,70.71,synthetic_time_series
+2023-10-01,Mokattam,Mokattam Corniche,126.502,17955.61,0.01214,99.45,70.65,synthetic_time_series
+2023-11-01,Mokattam,Mokattam Corniche,129.167,18333.95,0.02107,100.04,73.04,synthetic_time_series
+2023-12-01,Mokattam,Mokattam Corniche,130.257,18488.69,0.00844,99.59,71.98,synthetic_time_series
+2024-01-01,Mokattam,Mokattam Corniche,131.962,18730.67,0.01309,97.87,72.17,synthetic_time_series
+2024-02-01,Mokattam,Mokattam Corniche,135.118,19178.67,0.02392,98.44,73.6,synthetic_time_series
+2024-03-01,Mokattam,Mokattam Corniche,141.819,20129.81,0.04959,99.01,72.72,synthetic_time_series
+2024-04-01,Mokattam,Mokattam Corniche,144.516,20512.62,0.01902,98.24,72.93,synthetic_time_series
+2024-05-01,Mokattam,Mokattam Corniche,146.6,20808.33,0.01442,96.42,73.67,synthetic_time_series
+2024-06-01,Mokattam,Mokattam Corniche,149.939,21282.3,0.02278,97.97,75.41,synthetic_time_series
+2024-07-01,Mokattam,Mokattam Corniche,151.941,21566.48,0.01335,98.57,72.8,synthetic_time_series
+2024-08-01,Mokattam,Mokattam Corniche,153.764,21825.2,0.012,97.64,74.05,synthetic_time_series
+2024-09-01,Mokattam,Mokattam Corniche,153.799,21830.15,0.00023,96.93,75.91,synthetic_time_series
+2024-10-01,Mokattam,Mokattam Corniche,156.038,22148.06,0.01456,98.01,75.22,synthetic_time_series
+2024-11-01,Mokattam,Mokattam Corniche,157.003,22284.95,0.00618,98.54,75.92,synthetic_time_series
+2024-12-01,Mokattam,Mokattam Corniche,158.536,22502.63,0.00977,97.96,76.3,synthetic_time_series
+2025-01-01,Mokattam,Mokattam Corniche,158.997,22567.97,0.0029,98.13,76.56,synthetic_time_series
+2025-02-01,Mokattam,Mokattam Corniche,159.751,22675.08,0.00475,98.9,75.98,synthetic_time_series
+2025-03-01,Mokattam,Mokattam Corniche,162.002,22994.59,0.01409,99.45,74.12,synthetic_time_series
+2025-04-01,Mokattam,Mokattam Corniche,163.754,23243.17,0.01081,101.68,74.88,synthetic_time_series
+2025-05-01,Mokattam,Mokattam Corniche,165.791,23532.31,0.01244,101.12,75.29,synthetic_time_series
+2025-06-01,Mokattam,Mokattam Corniche,167.946,23838.2,0.013,101.53,75.61,synthetic_time_series
+2025-07-01,Mokattam,Mokattam Corniche,168.744,23951.57,0.00476,102.38,75.53,synthetic_time_series
+2025-08-01,Mokattam,Mokattam Corniche,170.98,24268.82,0.01325,101.88,75.32,synthetic_time_series
+2025-09-01,Mokattam,Mokattam Corniche,170.35,24179.43,-0.00368,101.37,76.14,synthetic_time_series
+2025-10-01,Mokattam,Mokattam Corniche,172.318,24458.77,0.01155,99.09,76.49,synthetic_time_series
+2025-11-01,Mokattam,Mokattam Corniche,175.991,24980.09,0.02131,99.03,76.16,synthetic_time_series
+2025-12-01,Mokattam,Mokattam Corniche,176.315,25026.07,0.00184,98.87,74.53,synthetic_time_series
+2026-01-01,Mokattam,Mokattam Corniche,176.272,25019.96,-0.00024,98.22,74,synthetic_time_series
+2026-02-01,Mokattam,Mokattam Corniche,176.157,25003.76,-0.00065,100.34,70.97,synthetic_time_series
+2026-03-01,Mokattam,Mokattam Corniche,178.77,25374.55,0.01483,101.34,69.53,synthetic_time_series
+2026-04-01,Mokattam,Mokattam Corniche,180.175,25574.07,0.00786,100.84,71.19,synthetic_time_series
+2026-05-01,Mokattam,Mokattam Corniche,181.809,25805.98,0.00907,101.51,72.3,synthetic_time_series
+2026-06-01,Mokattam,Mokattam Corniche,182.351,25882.89,0.00298,102.28,72.42,synthetic_time_series
+2026-07-01,Mokattam,Mokattam Corniche,185.108,26274.26,0.01512,104.13,72.39,synthetic_time_series
+2026-08-01,Mokattam,Mokattam Corniche,188.182,26710.47,0.0166,105.94,74.03,synthetic_time_series
+2026-09-01,Mokattam,Mokattam Corniche,193.798,27507.66,0.02985,106.43,74.09,synthetic_time_series
+2026-10-01,Mokattam,Mokattam Corniche,197.267,28000,0.0179,107.1,76,synthetic_time_series

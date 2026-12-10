@@ -1,0 +1,118 @@
+{
+  "status": "COMPLETED",
+  "listing_id": "AQM-NC-001",
+  "property_summary": {
+    "property_type": "Apartment",
+    "location": "New Cairo - 5th Settlement / Mountain Park - Mountain View iCity",
+    "area_sqm": 180.0,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "asking_price_egp": 8373000.0,
+    "asking_price_per_sqm_egp": 46516.67,
+    "finishing_level": "Ready/unspecified",
+    "installment_plan": {
+      "advertised_down_payment_egp": null,
+      "advertised_term": null
+    },
+    "source_reference": "https://aqarmap.com.eg/en/for-sale/apartment/cairo/new-cairo/",
+    "is_verified_deed": false
+  },
+  "investment_verdict": {
+    "decision": "NEGOTIATE",
+    "confidence_score": 0.86,
+    "executive_summary": "Property AQM-NC-001 shows viable fundamentals but asking price (8,373,000 EGP) is 9.65% above fair market value (7,636,000 EGP). Recommend negotiating down to target 7,483,000 EGP.",
+    "suggested_negotiation_target_egp": 7483000.0,
+    "key_positive_drivers": [
+      "Acceptable net rental yield of 5.04%.",
+      "High-growth district (12.5% quarterly price appreciation)."
+    ],
+    "key_risk_drivers": [
+      "Asking price is overpriced by 9.65% relative to comparable properties.",
+      "Asking price listing is unverified against official registered deed."
+    ]
+  },
+  "analytical_evidence": {
+    "market_intelligence": {
+      "market_segment": "Apartments in New Cairo - 5th Settlement",
+      "avg_price_per_sqm_egp": 58250.0,
+      "market_trend": "Appreciating",
+      "quarterly_growth_rate_pct": 12.5,
+      "area_demand_level": "High",
+      "data_confidence": 0.88,
+      "notes": "Based on Aqarmap observed area benchmark for New Cairo / Greater Cairo segment."
+    },
+    "comparables_valuation": {
+      "matched_comps_count": 2,
+      "estimated_fair_market_value_egp": 7636000.0,
+      "comp_avg_price_per_sqm_egp": 42423.2,
+      "price_discrepancy_pct": 9.65,
+      "comparables_summary": [
+        {
+          "comp_id": "COMP-AQM-NC-001-A",
+          "area_sqm": 180.0,
+          "price_egp": 7483280.0,
+          "price_per_sqm": 41573.78,
+          "similarity_score": 0.94
+        },
+        {
+          "comp_id": "COMP-AQM-NC-001-B",
+          "area_sqm": 190.0,
+          "price_egp": 8017800.0,
+          "price_per_sqm": 42198.95,
+          "similarity_score": 0.89
+        }
+      ],
+      "confidence_score": 0.85
+    },
+    "financial_returns": {
+      "estimated_monthly_rent_egp": 41400.0,
+      "annual_gross_rent_egp": 496340.0,
+      "gross_rental_yield_pct": 5.93,
+      "net_rental_yield_pct": 5.04,
+      "estimated_annual_cashflow_egp": 421889.0,
+      "cap_rate_pct": 5.04,
+      "cash_on_cash_roi_pct": 5.04,
+      "assumptions_used": {
+        "gross_yield_basis": "6.5% standard Cairo residential tier",
+        "operating_expense_ratio": "15% (maintenance, vacancy allowance)",
+        "financing": "Full cash or advertised installment basis without secondary mortgage loan"
+      }
+    },
+    "risk_assessment": {
+      "overall_risk_score": 4.5,
+      "risk_level": "Medium",
+      "legal_risk_status": "Preliminary check passed / Unverified deed",
+      "developer_delivery_risk": "Standard developer delivery track record",
+      "liquidity_risk": "Medium (High transaction volume district)",
+      "risk_flags": [
+        "Asking price listing is unverified against official registered deed."
+      ]
+    }
+  },
+  "transparency_and_audit": {
+    "data_quality_warnings": [
+      "Listing price is an unverified observed asking price from public portal; not a closed transaction."
+    ],
+    "assumptions_applied": {
+      "gross_yield_basis": "6.5% standard Cairo residential tier",
+      "operating_expense_ratio": "15% (maintenance, vacancy allowance)",
+      "financing": "Full cash or advertised installment basis without secondary mortgage loan"
+    },
+    "execution_status_by_agent": {
+      "input_validation": "SUCCESS",
+      "comparable_properties": "SUCCESS",
+      "market_analysis": "SUCCESS",
+      "risk_analysis": "SUCCESS",
+      "decision_synthesis": "SUCCESS",
+      "financial_analysis": "SUCCESS"
+    },
+    "retry_telemetry": {
+      "comparable_properties": 0,
+      "market_analysis": 0,
+      "risk_analysis": 0,
+      "financial_analysis": 0
+    },
+    "errors_logged": [],
+    "timestamp_utc": "2026-12-04T22:30:27.745893+00:00"
+  }
+}

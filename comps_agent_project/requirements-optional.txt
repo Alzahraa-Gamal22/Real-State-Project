@@ -1,0 +1,4 @@
+# Optional vector database backend; NumPy backend works without this.
+chromadb>=0.5
+# Optional: only needed when running the complete LangGraph orchestration.
+langgraph>=0.2
