@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous Real Estate Investment Intelligence
 
 An end-to-end **LangGraph Multi-Agent AI System** for evaluating Egyptian real estate investments — integrating all 5 specialized agents, an expanded **7,139-record cleaned dataset** (`4,639` real asking-price listings + `2,500` synthetic benchmark underwriting records), a **FastAPI + SQLite** backend, and a **React + TypeScript + Tailwind + Recharts** interactive investment dashboard.
@@ -96,3 +97,4 @@ Frontend production build check:
 cd frontend
 npm run build
 ```
+=======
